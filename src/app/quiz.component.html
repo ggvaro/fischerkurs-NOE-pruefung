@@ -1,52 +1,138 @@
-<div class="quiz-layout">
-  <!-- Sidebar: range selector -->
-  <aside class="sidebar">
-    <h3>Range Selector</h3>
-    <label>
-      From:
-      <input type="number" [(ngModel)]="startNumber" min="1">
-    </label>
-    <label>
-      To:
-      <input type="number" [(ngModel)]="endNumber" [min]="startNumber || 1">
-    </label>
-    <button (click)="applyRange()">Apply Range</button>
-    <button (click)="resetQuiz()">Reset Full Quiz</button>
-  </aside>
+<header class="top">
+  <h1>Fischerkurs NÖ <span>Prüfungstrainer</span></h1>
+  @if (screen() !== 'setup') {
+    <button class="btn ghost" type="button" (click)="backToSetup()">Beenden</button>
+  }
+</header>
 
-  <!-- Main: active question -->
-  <main class="quiz-main" *ngIf="question">
-    <p><strong>Progress:</strong> Question {{ currentIndex }} / {{ questions.length }}</p>
-    <h2>Question:</h2>
-    <p>{{ question.number }}. {{ question.question }}</p>
+<main class="wrap">
+  @if (loading()) {
+    <p class="state">Fragen werden geladen …</p>
+  } @else if (error()) {
+    <p class="state error" role="alert">Die Fragen konnten nicht geladen werden. Bitte Seite neu laden.</p>
+  } @else {
+    @switch (screen()) {
+      @case ('setup') {
+        <section class="card">
+          <h2>Was möchtest du üben?</h2>
 
-    <button (click)="showAnswer = true" *ngIf="!showAnswer">Show Answer</button>
-    <p *ngIf="showAnswer"><strong>Answer:</strong> {{ question.answer }}</p>
+          <fieldset class="modes">
+            <legend class="sr">Modus</legend>
+            @for (m of modes; track m.key) {
+              <label class="mode" [class.on]="mode() === m.key">
+                <input type="radio" name="mode" [checked]="mode() === m.key" (change)="mode.set(m.key)" />
+                <strong>{{ m.label }}</strong>
+                <small>{{ m.hint }}</small>
+              </label>
+            }
+          </fieldset>
 
-    <div class="answer-buttons">
-      <button (click)="markCorrect()">✅ I got it right</button>
-      <button (click)="markIncorrect()">❌ I got it wrong</button>
-    </div>
-  </main>
+          <h3>Themen</h3>
+          <div class="chips">
+            @for (t of topicStats(); track t.key) {
+              <label class="chip" [class.on]="selectedTopics().includes(t.key)">
+                <input
+                  type="checkbox"
+                  [checked]="selectedTopics().includes(t.key)"
+                  (change)="toggleTopic(t.key)"
+                />
+                {{ t.label }} <small>{{ t.total }}</small>
+              </label>
+            }
+          </div>
 
-  <!-- Main: quiz completed -->
-  <main class="quiz-main" *ngIf="!question && questions.length > 0">
-    <h3>Quiz Completed</h3>
-    <p>You answered <strong>{{ getScore() }}</strong> correctly.</p>
-    <button (click)="applyRange()">Restart Range</button>
-    <button (click)="resetQuiz()">Reset Full Quiz</button>
-  </main>
+          <div class="row">
+            <label class="field">
+              Fragen von
+              <input type="number" min="1" inputmode="numeric" [value]="from() ?? ''" (input)="setNumber('from', $any($event.target).value)" placeholder="1" />
+            </label>
+            <label class="field">
+              bis
+              <input type="number" min="1" inputmode="numeric" [value]="to() ?? ''" (input)="setNumber('to', $any($event.target).value)" placeholder="338" />
+            </label>
+            @if (mode() === 'exam') {
+              <label class="field">
+                Anzahl Fragen
+                <input type="number" min="1" inputmode="numeric" [value]="examSize()" (input)="setExamSize($any($event.target).value)" />
+              </label>
+            }
+          </div>
 
-  <!-- Footer: list of all questions -->
-  <section class="question-list" *ngIf="questions.length > 0">
-    <h3>Questions in this set</h3>
-    <ul>
-      <li *ngFor="let q of questions; let i = index"
-          [ngClass]="getQuestionStatus(i)">
-        {{ q.number }}. {{ q.question }}. {{ q.answer }}
-        <span *ngIf="q.userAnswerStatus === 'correct'">✅</span>
-        <span *ngIf="q.userAnswerStatus === 'incorrect'">❌</span>
-      </li>
-    </ul>
-  </section>
-</div>
+          <div class="row go">
+            <button class="btn primary" type="button" [disabled]="poolSize() === 0" (click)="start()">
+              Start · {{ poolSize() }} {{ poolSize() === 1 ? 'Frage' : 'Fragen' }}
+            </button>
+            @if (poolSize() === 0 && mode() === 'weak') {
+              <span class="hint">Noch keine falsch beantworteten Fragen – starte zuerst im Modus „Lernen“.</span>
+            }
+          </div>
+        </section>
+
+        <section class="card">
+          <h2>Dein Fortschritt <small>{{ totalKnown() }} / {{ all().length }} sicher</small></h2>
+          @for (t of topicStats(); track t.key) {
+            <div class="stat">
+              <span>{{ t.label }}</span>
+              <progress [value]="t.known" [max]="t.total" [attr.aria-label]="t.label"></progress>
+              <span class="pct">{{ t.pct }} %</span>
+            </div>
+          }
+          <button class="btn ghost small" type="button" (click)="resetProgress()">Fortschritt zurücksetzen</button>
+        </section>
+      }
+
+      @case ('quiz') {
+        @if (current(); as q) {
+          <div class="meter" aria-hidden="true"><i [style.width.%]="progressPct()"></i></div>
+          <section class="card flash">
+            <p class="meta">
+              Frage {{ index() + 1 }} von {{ deck().length }} · Nr. {{ q.number }} · {{ topicLabel(q.topic) }}
+            </p>
+            <h2 class="q">{{ q.question }}</h2>
+
+            @if (revealed()) {
+              <div class="a" aria-live="polite">
+                <span class="label">Antwort</span>
+                <p>{{ q.answer }}</p>
+              </div>
+              <div class="row verdict">
+                <button class="btn bad" type="button" (click)="answer('w')">✗ Falsch <kbd>←</kbd></button>
+                <button class="btn good" type="button" (click)="answer('c')">✓ Richtig <kbd>→</kbd></button>
+              </div>
+            } @else {
+              <button class="btn primary wide" type="button" (click)="reveal()">Antwort zeigen <kbd>Leertaste</kbd></button>
+            }
+          </section>
+        }
+      }
+
+      @case ('result') {
+        <section class="card result">
+          <h2>Geschafft!</h2>
+          <p class="score"><strong>{{ scorePct() }} %</strong> richtig · {{ correctCount() }} von {{ deck().length }}</p>
+          <div class="row">
+            @if (wrongQuestions().length > 0) {
+              <button class="btn primary" type="button" (click)="retryWrong()">
+                {{ wrongQuestions().length }} Fehler wiederholen
+              </button>
+            }
+            <button class="btn" type="button" (click)="start()">Neu mischen</button>
+            <button class="btn ghost" type="button" (click)="backToSetup()">Zur Auswahl</button>
+          </div>
+
+          @if (wrongQuestions().length > 0) {
+            <h3>Zum Nachlesen</h3>
+            <ul class="review">
+              @for (q of wrongQuestions(); track q.id) {
+                <li>
+                  <b>{{ q.number }}. {{ q.question }}</b>
+                  <span>{{ q.answer }}</span>
+                </li>
+              }
+            </ul>
+          }
+        </section>
+      }
+    }
+  }
+</main>
