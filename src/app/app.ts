@@ -1,13 +1,9 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { QuizComponent } from './quiz.component';
 
 @Component({
   selector: 'app-root',
-  standalone: true,
   imports: [QuizComponent],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+  template: '<app-quiz />',
 })
-export class App {
-  protected readonly title = signal('quiz-app');
-}
+export class App {}

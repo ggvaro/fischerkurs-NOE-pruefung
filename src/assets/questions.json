@@ -1,1632 +1,2284 @@
 [
   {
+    "id": 1,
+    "number": 1,
+    "topic": "recht",
     "question": "Was sind Wassertiere im Sinne des Fischereigesetzes?",
-    "answer": "Fische, Neunaugen, Krustentiere, Fischnahrtiere, Muscheln",
-    "number": "1"
+    "answer": "Fische, Neunaugen, Krustentiere, Fischnährtiere, Muscheln"
   },
   {
+    "id": 2,
+    "number": 2,
+    "topic": "recht",
     "question": "Was bedeutet Weidgerechtigkeit beim Fischfang?",
-    "answer": "Unter Weidgerechtigkeit versteht man die Summe der - im Rahmen der gesetzlichen Bestimmungen - zu einer gewissen Zeit in einer bestimmten Gegend allgemein akzeptierten Verhaltensweisen beim Fischen.",
-    "number": "2"
+    "answer": "Unter Weidgerechtigkeit versteht man die Summe der - im Rahmen der gesetzlichen Bestimmungen - zu einer gewissen Zeit in einer bestimmten Gegend allgemein akzeptierten Verhaltensweisen beim Fischen."
   },
   {
-    "question": "Welcher Fisch gilt in Niederosterreich als eingeburgert?",
-    "answer": "Regenbogenforelle",
-    "number": "3"
+    "id": 3,
+    "number": 3,
+    "topic": "recht",
+    "question": "Welcher Fisch gilt in Niederösterreich als eingebürgert?",
+    "answer": "Regenbogenforelle"
   },
   {
+    "id": 4,
+    "number": 4,
+    "topic": "recht",
     "question": "Darf in Fischaufstiegshilfen geangelt werden?",
-    "answer": "Nein",
-    "number": "4"
+    "answer": "Nein"
   },
   {
-    "question": "Fur welche Wassertiere gibt es Schonzeiten und BrittelmaBe?",
-    "answer": "Fur alle in der NÖ Fischereiverordnung angeführten Wassertiere",
-    "number": "5"
+    "id": 5,
+    "number": 5,
+    "topic": "recht",
+    "question": "Für welche Wassertiere gibt es Schonzeiten und Brittelmaße?",
+    "answer": "Für alle in der NÖ Fischereiverordnung angeführten Wassertiere"
   },
   {
-    "question": "Wer benotigt gultige Fischereidokumente?",
-    "answer": "Grundsatzlich jeder, der die Fischerei ausubt und dos 14. Lebensjahr vollendet hat",
-    "number": "6"
+    "id": 6,
+    "number": 6,
+    "topic": "recht",
+    "question": "Wer benötigt gültige Fischereidokumente?",
+    "answer": "Grundsätzlich jeder, der die Fischerei ausübt und das 14. Lebensjahr vollendet hat"
   },
   {
+    "id": 7,
+    "number": 7,
+    "topic": "recht",
     "question": "Darf man sich einen Hecht mit 45 cm im Mai aneignen?",
-    "answer": "Nein",
-    "number": "7"
+    "answer": "Nein"
   },
   {
-    "question": "darf man sich einen Huchen mit 76 cm im Mai aneignen?",
-    "answer": "Nein",
-    "number": "8"
+    "id": 8,
+    "number": 8,
+    "topic": "recht",
+    "question": "Darf man sich einen Huchen mit 76 cm im Mai aneignen?",
+    "answer": "Nein"
   },
   {
-    "question": "darf man sich einen Waller/Weis mit 75 cm im Juli aneignen?",
-    "answer": "Jo",
-    "number": "9"
+    "id": 9,
+    "number": 9,
+    "topic": "recht",
+    "question": "Darf man sich einen Waller/Wels mit 75 cm im Juli aneignen?",
+    "answer": "Ja"
   },
   {
-    "question": "darf man sich einen Zander mit 38 cm im November aneignen?",
-    "answer": "Jo",
-    "number": "10"
+    "id": 10,
+    "number": 10,
+    "topic": "recht",
+    "question": "Darf man sich einen Zander mit 38 cm im November aneignen?",
+    "answer": "Ja"
   },
   {
-    "question": "darf man sich eine Asche mit 35 cm im Juni aneignen?",
-    "answer": "Jo",
-    "number": "11"
+    "id": 11,
+    "number": 11,
+    "topic": "recht",
+    "question": "Darf man sich eine Asche mit 35 cm im Juni aneignen?",
+    "answer": "Ja"
   },
   {
-    "question": "darf man sich eine Asche mit 35 cm im Marz aneignen?",
-    "answer": "Nein",
-    "number": "12"
+    "id": 12,
+    "number": 12,
+    "topic": "recht",
+    "question": "Darf man sich eine Asche mit 35 cm im März aneignen?",
+    "answer": "Nein"
   },
   {
-    "question": "darf man sich eine Bachforelle mit 24 cm im April aneignen?",
-    "answer": "Nein",
-    "number": "13"
+    "id": 13,
+    "number": 13,
+    "topic": "recht",
+    "question": "Darf man sich eine Bachforelle mit 24 cm im April aneignen?",
+    "answer": "Nein"
   },
   {
-    "question": "darf man sich eine Barbe mit einer Lange von 35 cm im Juli aneignen?",
-    "answer": "Jo",
-    "number": "14"
+    "id": 14,
+    "number": 14,
+    "topic": "recht",
+    "question": "Darf man sich eine Barbe mit einer Länge von 35 cm im Juli aneignen?",
+    "answer": "Ja"
   },
   {
-    "question": "darf man sich eine Elritze mit 12 cm im Juli aneignen?",
-    "answer": "Jo",
-    "number": "15"
+    "id": 15,
+    "number": 15,
+    "topic": "recht",
+    "question": "Darf man sich eine Elritze mit 12 cm im Juli aneignen?",
+    "answer": "Ja"
   },
   {
-    "question": "darf man sich eine Koppe mit 12 cm im April aneignen?",
-    "answer": "Nein",
-    "number": "16"
+    "id": 16,
+    "number": 16,
+    "topic": "recht",
+    "question": "Darf man sich eine Koppe mit 12 cm im April aneignen?",
+    "answer": "Nein"
   },
   {
-    "question": "darf man sich eine Guster mit 25 cm im August aneignen?",
-    "answer": "Jo",
-    "number": "17"
+    "id": 17,
+    "number": 17,
+    "topic": "recht",
+    "question": "Darf man sich eine Güster mit 25 cm im August aneignen?",
+    "answer": "Ja"
   },
   {
-    "question": "Welche Fischart ist ganzjahrig geschont?",
-    "answer": "Schlammpeitzger",
-    "number": "19"
+    "id": 19,
+    "number": 19,
+    "topic": "recht",
+    "question": "Welche Fischart ist ganzjährig geschont?",
+    "answer": "Schlammpeitzger"
   },
   {
-    "question": "darf ein Fischereiaufseher die Herausgabe widerrechtlich gefangener Fische verlangen?",
-    "answer": "Jo",
-    "number": "20"
+    "id": 20,
+    "number": 20,
+    "topic": "recht",
+    "question": "Darf ein Fischereiaufseher die Herausgabe widerrechtlich gefangener Fische verlangen?",
+    "answer": "Ja"
   },
   {
-    "question": "FOr welchen Zeitraum gibt es Fischergast- karten im Bundesland Niederosterreich?",
-    "answer": "Fur 30 Toge ab Ausfolgedatum",
-    "number": "21"
+    "id": 21,
+    "number": 21,
+    "topic": "recht",
+    "question": "Für welchen Zeitraum gibt es Fischergastkarten im Bundesland Niederösterreich?",
+    "answer": "Für 30 Tage ab Ausfolgedatum"
   },
   {
-    "question": "In welchem Gesetz werden die Bestimmun- gen zur AusObung der Fischerei festgelegt?",
-    "answer": "Im NO Fischereigesetz 2001",
-    "number": "22"
+    "id": 22,
+    "number": 22,
+    "topic": "recht",
+    "question": "In welchem Gesetz werden die Bestimmungen zur Ausübung der Fischerei festgelegt?",
+    "answer": "Im NÖ Fischereigesetz 2001"
   },
   {
-    "question": "Welche Fischereidokumente fur die AusObung der Angelfischerei in NO gibt es?",
-    "answer": "Die Fischerkarte fur NO (blau) und die Fischergastkarte fur NO (weiB)",
-    "number": "23"
+    "id": 23,
+    "number": 23,
+    "topic": "recht",
+    "question": "Welche Fischereidokumente für die Ausübung der Angelfischerei in NÖ gibt es?",
+    "answer": "Die Fischerkarte für NÖ (blau) und die Fischergastkarte für NÖ (weiß)"
   },
   {
-    "question": "Was benotigt ein Lizenznehmer?",
-    "answer": "Er muss im Besitz einer gOltigen Fischerkarte oder Fischergastkarte fur NO und einer privatrechtlichen Erlaubnis (Lizenz) des\nFischereiausObungsberechtigten sein",
-    "number": "24"
+    "id": 24,
+    "number": 24,
+    "topic": "recht",
+    "question": "Was benötigt ein Lizenznehmer?",
+    "answer": "Er muss im Besitz einer gültigen Fischerkarte oder Fischergastkarte für NÖ und einer privatrechtlichen Erlaubnis (Lizenz) des Fischereiausübungsberechtigten sein"
   },
   {
-    "question": "Wie wird die GOltigkeit der Fischerkarte verlangert?",
-    "answer": "Durch nachweisliche Bezahlung der Fischerkartenabgabe und des Verbands- beitrages fur dos jeweilige Kalenderjahr",
-    "number": "25"
+    "id": 25,
+    "number": 25,
+    "topic": "recht",
+    "question": "Wie wird die Gültigkeit der Fischerkarte verlängert?",
+    "answer": "Durch nachweisliche Bezahlung der Fischerkartenabgabe und des Verbandsbeitrages für das jeweilige Kalenderjahr"
   },
   {
+    "id": 26,
+    "number": 26,
+    "topic": "recht",
     "question": "Wird die Fischerei durch Bundes- oder Landesgesetze geregelt?",
-    "answer": "Durch Landesgesetze (NO Fischereigesetz 2001)",
-    "number": "26"
+    "answer": "Durch Landesgesetze (NÖ Fischereigesetz 2001)"
   },
   {
-    "question": "Welche rechtlichen Voraussetzungen sind fur den Fischfang notwendig?",
-    "answer": "Ab Vollendung des 14. Lebensjahres eine gOltige Fischerkarte oder Fischergastkarte fur NO und eine Lizenz fur dos jeweilige Gewasser",
-    "number": "27"
+    "id": 27,
+    "number": 27,
+    "topic": "recht",
+    "question": "Welche rechtlichen Voraussetzungen sind für den Fischfang notwendig?",
+    "answer": "Ab Vollendung des 14. Lebensjahres eine gültige Fischerkarte oder Fischergastkarte für NÖ und eine Lizenz für das jeweilige Gewässer"
   },
   {
-    "question": "darf ein Angler UfergrundstOcke betreten?",
-    "answer": "Grundsatzlich ja, aber es muss in AusObung der Fischerei sein",
-    "number": "28"
+    "id": 28,
+    "number": 28,
+    "topic": "recht",
+    "question": "Darf ein Angler Ufergrundstücke betreten?",
+    "answer": "Grundsätzlich ja, aber es muss in Ausübung der Fischerei sein"
   },
   {
+    "id": 29,
+    "number": 29,
+    "topic": "recht",
     "question": "Wer darf die Fischerkarte und Lizenz kontrollieren?",
-    "answer": "Der fur dos jeweilige Gewasser bestellte Fischereiaufseher und die Polizei",
-    "number": "29"
+    "answer": "Der für das jeweilige Gewässer bestellte Fischereiaufseher und die Polizei"
   },
   {
-    "question": "Wozu dienen BrittelmaBe?",
-    "answer": "Damit Fische vor Entnahme zumindest einmal ablaichen konnen",
-    "number": "30"
+    "id": 30,
+    "number": 30,
+    "topic": "recht",
+    "question": "Wozu dienen Brittelmaße?",
+    "answer": "Damit Fische vor Entnahme zumindest einmal ablaichen können"
   },
   {
-    "question": "Wie wird dos BrittelmaB beim Fisch gemessen?",
-    "answer": "Der Fisch wird von der Kopfspitze bis zum Ende der Schwanzflosse gemessen",
-    "number": "31"
+    "id": 31,
+    "number": 31,
+    "topic": "recht",
+    "question": "Wie wird das Brittelmaß beim Fisch gemessen?",
+    "answer": "Der Fisch wird von der Kopfspitze bis zum Ende der Schwanzflosse gemessen"
   },
   {
-    "question": "darf ein Fanggerat dos mit Angeln (Haken) versehen ist, ohne Beisein des Fischers ausgelegt werden?",
-    "answer": "Nein",
-    "number": "32"
+    "id": 32,
+    "number": 32,
+    "topic": "recht",
+    "question": "Darf ein Fanggerät das mit Angeln (Haken) versehen ist, ohne Beisein des Fischers ausgelegt werden?",
+    "answer": "Nein"
   },
   {
+    "id": 33,
+    "number": 33,
+    "topic": "recht",
     "question": "Welche Angaben muss der Fangbericht jedenfalls enthalten?",
-    "answer": "Anzahl der entnommenen Fische",
-    "number": "33"
+    "answer": "Anzahl der entnommenen Fische"
   },
   {
-    "question": "Wo darf die Fischerei nicht ausgeObt werden?",
-    "answer": "In Fischwanderhilfen",
-    "number": "34"
+    "id": 34,
+    "number": 34,
+    "topic": "recht",
+    "question": "Wo darf die Fischerei nicht ausgeübt werden?",
+    "answer": "In Fischwanderhilfen"
   },
   {
-    "question": "Wo sind die Schonzeiten und BrittelmaBe fur\nFische, Neunaugen, Krustentieren und Muscheln in Niederosterreich festgelegt?",
-    "answer": "In der NO Fischereiverordnung 2002",
-    "number": "35"
+    "id": 35,
+    "number": 35,
+    "topic": "recht",
+    "question": "Wo sind die Schonzeiten und Brittelmaße für Fische, Neunaugen, Krustentieren und Muscheln in Niederösterreich festgelegt?",
+    "answer": "In der NÖ Fischereiverordnung 2002"
   },
   {
+    "id": 37,
+    "number": 37,
+    "topic": "recht",
     "question": "Was ist eine Lizenz?",
-    "answer": "Die Lizenz ist eine vom Fischereiausubungs- berechtigten an den Fischergast erteilte, nicht ubertragbare Erlaubnis zum Fischen",
-    "number": "37"
+    "answer": "Die Lizenz ist eine vom Fischereiausübungsberechtigten an den Fischergast erteilte, nicht übertragbare Erlaubnis zum Fischen"
   },
   {
-    "question": "darf sich ein Fischer alle gefangenen Fische und Krustentiere aneignen?",
-    "answer": "Nein, die Anzahl richtet sich nach der Fischereiordnung des jeweiligen Reviers. In der Schonzeit oder unter dem BrittelmaB gefangene Wassertiere mussen vorsichtig ins Wasser zuruckgesetzt werden",
-    "number": "38"
+    "id": 38,
+    "number": 38,
+    "topic": "recht",
+    "question": "Darf sich ein Fischer alle gefangenen Fische und Krustentiere aneignen?",
+    "answer": "Nein, die Anzahl richtet sich nach der Fischereiordnung des jeweiligen Reviers. In der Schonzeit oder unter dem Brittelmaß gefangene Wassertiere müssen vorsichtig ins Wasser zurückgesetzt werden"
   },
   {
-    "question": "darf sich ein Fischer Neunaugen aneignen?",
-    "answer": "Nein, Neunaugen sind ganzjahrig geschont",
-    "number": "39"
+    "id": 39,
+    "number": 39,
+    "topic": "recht",
+    "question": "Darf sich ein Fischer Neunaugen aneignen?",
+    "answer": "Nein, Neunaugen sind ganzjährig geschont"
   },
   {
-    "question": "Welche Fangmittel, Fanggerate bzw. Vorrichtungen sind beim Fischfang verboten?",
-    "answer": "Explosivstoffe, Schusswaffen, Harpunen, Betaubungsmittel, Gifte und Schlingen, elektrischer Strom, kunstliche Lichtquellen und\nEcholot",
-    "number": "40"
+    "id": 40,
+    "number": 40,
+    "topic": "recht",
+    "question": "Welche Fangmittel, Fanggeräte bzw. Vorrichtungen sind beim Fischfang verboten?",
+    "answer": "Explosivstoffe, Schusswaffen, Harpunen, Betäubungsmittel, Gifte und Schlingen, elektrischer Strom, künstliche Lichtquellen und Echolot"
   },
   {
-    "question": "Durfen ouch eingefriedete Ufergrundstucke betreten werden?",
-    "answer": "Das Betreten ist nur nach vorheriger Anmeldung\nbeim Grundeigentumer oder beim Nutzungsberechtigten gestattet",
-    "number": "41"
+    "id": 41,
+    "number": 41,
+    "topic": "recht",
+    "question": "Dürfen auch eingefriedete Ufergrundstücke betreten werden?",
+    "answer": "Das Betreten ist nur nach vorheriger Anmeldung beim Grundeigentümer oder beim Nutzungsberechtigten gestattet"
   },
   {
-    "question": "Durfen Ufergrundstucke ouch befahren werden?",
-    "answer": "Nein, auBer zur sachgemaBen und nach haltigen Bewirtschaftung eines Fischwassers",
-    "number": "42"
+    "id": 42,
+    "number": 42,
+    "topic": "recht",
+    "question": "Dürfen Ufergrundstücke auch befahren werden?",
+    "answer": "Nein, außer zur sachgemäßen und nachhaltigen Bewirtschaftung eines Fischwassers"
   },
   {
+    "id": 43,
+    "number": 43,
+    "topic": "recht",
     "question": "Wann hat der Wildkarpfen Schonzeit?",
-    "answer": "1. Mai bis 30. Juni",
-    "number": "43"
+    "answer": "1. Mai bis 30. Juni"
   },
   {
-    "question": "Welches BrittelmaB hat der Wildkarpfen?",
-    "answer": "35cm",
-    "number": "44"
+    "id": 44,
+    "number": 44,
+    "topic": "recht",
+    "question": "Welches Brittelmaß hat der Wildkarpfen?",
+    "answer": "35 cm"
   },
   {
+    "id": 45,
+    "number": 45,
+    "topic": "recht",
     "question": "Wann hat der Wolgazander Schonzeit?",
-    "answer": "1. April- 31.Mai",
-    "number": "45"
+    "answer": "1. April- 31.Mai"
   },
   {
-    "question": "Welches BrittelmaB hat der Wolgazander?",
-    "answer": "35cm",
-    "number": "46"
+    "id": 46,
+    "number": 46,
+    "topic": "recht",
+    "question": "Welches Brittelmaß hat der Wolgazander?",
+    "answer": "35 cm"
   },
   {
-    "question": "Wann hat die Guster Schonzeit?",
-    "answer": "1 . Mai - 31. Mai",
-    "number": "47"
+    "id": 47,
+    "number": 47,
+    "topic": "recht",
+    "question": "Wann hat die Güster Schonzeit?",
+    "answer": "1. Mai - 31. Mai"
   },
   {
+    "id": 48,
+    "number": 48,
+    "topic": "recht",
     "question": "Wann hat der Hecht Schonzeit?",
-    "answer": "1 . Februar - 30. April",
-    "number": "48"
+    "answer": "1. Februar - 30. April"
   },
   {
-    "question": "Welches BrittelmaB hat der Hecht?",
-    "answer": "50cm",
-    "number": "49"
+    "id": 49,
+    "number": 49,
+    "topic": "recht",
+    "question": "Welches Brittelmaß hat der Hecht?",
+    "answer": "50 cm"
   },
   {
+    "id": 50,
+    "number": 50,
+    "topic": "recht",
     "question": "Wann hat der Zander Schonzeit?",
-    "answer": "1. April- 31.Mai",
-    "number": "50"
+    "answer": "1. April- 31.Mai"
   },
   {
-    "question": "Welche MaBnahmen sind bei Gewasserverunreinigungen zu setzen?",
-    "answer": "Sofortige Meldung an Bezirkshauptmannschaft\noder Polizei, Fischereiaufseher und Fischereiausubungsberechtigten",
-    "number": "51"
+    "id": 51,
+    "number": 51,
+    "topic": "recht",
+    "question": "Welche Maßnahmen sind bei Gewässerverunreinigungen zu setzen?",
+    "answer": "Sofortige Meldung an Bezirkshauptmannschaft oder Polizei, Fischereiaufseher und Fischereiausübungsberechtigten"
   },
   {
-    "question": "darf eine Flussperlmuschel entnommen werden?",
-    "answer": "Nein, es ist verboten",
-    "number": "52"
+    "id": 52,
+    "number": 52,
+    "topic": "recht",
+    "question": "Darf eine Flussperlmuschel entnommen werden?",
+    "answer": "Nein, es ist verboten"
   },
   {
-    "question": "Welche Wassertiere sind ganzjahrig geschont?",
-    "answer": "Gemeine Flussmuschel und Malermuschel",
-    "number": "53"
+    "id": 53,
+    "number": 53,
+    "topic": "recht",
+    "question": "Welche Wassertiere sind ganzjährig geschont?",
+    "answer": "Gemeine Flussmuschel und Malermuschel"
   },
   {
-    "question": "Was ist bei ausgewiesenen Laichschonge- bieten It. Wasserrechtsgesetz zu beachten?",
-    "answer": "Es ist jede Tatigkeit verboten, die dos Laichen oder die Fischbrut gefahrdet",
-    "number": "54"
+    "id": 54,
+    "number": 54,
+    "topic": "recht",
+    "question": "Was ist bei ausgewiesenen Laichschongebieten lt. Wasserrechtsgesetz zu beachten?",
+    "answer": "Es ist jede Tätigkeit verboten, die das Laichen oder die Fischbrut gefährdet"
   },
   {
-    "question": "Was geschieht mit in der Schonzeit oder unter dem BrittelmaB gefangenen Fischen?",
-    "answer": "Sie sind sofort schonend zuruckzusetzen",
-    "number": "55"
+    "id": 55,
+    "number": 55,
+    "topic": "recht",
+    "question": "Was geschieht mit in der Schonzeit oder unter dem Brittelmaß gefangenen Fischen?",
+    "answer": "Sie sind sofort schonend zurückzusetzen"
   },
   {
-    "question": "Sind Lizenznehmer verpflichtet, einen Fangberichtabzugeben?",
-    "answer": "Jo, der Fangbericht ist nach dem Fischerei- gesetz verpflichtend vorgeschrieben",
-    "number": "56"
+    "id": 56,
+    "number": 56,
+    "topic": "recht",
+    "question": "Sind Lizenznehmer verpflichtet, einen Fangbericht abzugeben?",
+    "answer": "Ja, der Fangbericht ist nach dem Fischereigesetz verpflichtend vorgeschrieben"
   },
   {
-    "question": "darfen Fische als Kader verwendet werden?",
-    "answer": "Nur in totem Zustand",
-    "number": "58"
+    "id": 58,
+    "number": 58,
+    "topic": "recht",
+    "question": "Dürfen Fische als Köder verwendet werden?",
+    "answer": "Nur in totem Zustand"
   },
   {
-    "question": "Wo ist eine Fischergostkarte erhaltlich?",
-    "answer": "Beim FischereiausObungsberechtigten",
-    "number": "59"
+    "id": 59,
+    "number": 59,
+    "topic": "recht",
+    "question": "Wo ist eine Fischergastkarte erhältlich?",
+    "answer": "Beim Fischereiausübungsberechtigten"
   },
   {
+    "id": 60,
+    "number": 60,
+    "topic": "recht",
     "question": "Wie muss sich ein Fischereiaufseher zu erkennen geben?",
-    "answer": "Er muss auf der linken Brustseite dos\nDienstabzeichen (Bronze) often tragen und seinen Dienstausweis vorweisen kannen",
-    "number": "60"
+    "answer": "Er muss auf der linken Brustseite das Dienstabzeichen (Bronze) offen tragen und seinen Dienstausweis vorweisen können"
   },
   {
-    "question": "Sind Flussmuscheln als Kader erlaubt?",
-    "answer": "Nein",
-    "number": "61"
+    "id": 61,
+    "number": 61,
+    "topic": "recht",
+    "question": "Sind Flussmuscheln als Köder erlaubt?",
+    "answer": "Nein"
   },
   {
-    "question": "Fallt dos Harpunieren unter verbotene Fangmethoden?",
-    "answer": "Jo, es ist eine verbotene Fangmethode",
-    "number": "62"
+    "id": 62,
+    "number": 62,
+    "topic": "recht",
+    "question": "Fällt das Harpunieren unter verbotene Fangmethoden?",
+    "answer": "Ja, es ist eine verbotene Fangmethode"
   },
   {
+    "id": 63,
+    "number": 63,
+    "topic": "recht",
     "question": "Was ist nach dem Fang eines Fisches sofort festzustellen?",
-    "answer": "Art, Schonzeit und BrittelmaB",
-    "number": "63"
+    "answer": "Art, Schonzeit und Brittelmaß"
   },
   {
-    "question": "Welches Fanggerat ist verboten?",
-    "answer": "Schlinge",
-    "number": "64"
+    "id": 64,
+    "number": 64,
+    "topic": "recht",
+    "question": "Welches Fanggerät ist verboten?",
+    "answer": "Schlinge"
   },
   {
-    "question": "darfen Sie eine Lizenz an eine andere Person Obertragen?",
-    "answer": "Nein",
-    "number": "65"
+    "id": 65,
+    "number": 65,
+    "topic": "recht",
+    "question": "Dürfen Sie eine Lizenz an eine andere Person übertragen?",
+    "answer": "Nein"
   },
   {
+    "id": 66,
+    "number": 66,
+    "topic": "recht",
     "question": "Welche Angabe hat eine Lizenz unter anderem jedenfalls zu enthalten?",
-    "answer": "Den Namen des Lizenzgebers und des Lizenznehmers",
-    "number": "66"
+    "answer": "Den Namen des Lizenzgebers und des Lizenznehmers"
   },
   {
-    "question": "Welche Aufzeichnungen haben Sie als Fischergost zu fOhren?",
-    "answer": "Fangbericht",
-    "number": "67"
+    "id": 67,
+    "number": 67,
+    "topic": "recht",
+    "question": "Welche Aufzeichnungen haben Sie als Fischergast zu führen?",
+    "answer": "Fangbericht"
   },
   {
+    "id": 68,
+    "number": 68,
+    "topic": "recht",
     "question": "Wer ist Fischereiberechtigter?",
-    "answer": "Der Besitzer eines Fischereirechtes",
-    "number": "68"
+    "answer": "Der Besitzer eines Fischereirechtes"
   },
   {
+    "id": 69,
+    "number": 69,
+    "topic": "recht",
     "question": "Was ist eine Schonzeit?",
-    "answer": "Der Zeitraum, in dem der absichtliche Fang sowie die Aneignung der geschonten Tiere\nverboten ist",
-    "number": "69"
+    "answer": "Der Zeitraum, in dem der absichtliche Fang sowie die Aneignung der geschonten Tiere verboten ist"
   },
   {
-    "question": "Brauchen Sie die Zustimmung des FischereiausObungsberechtigten, um Fischnahrtiere aus einem Fischwosser zu\nentnehmen?",
-    "answer": "Fischnahrtiere unterliegen dem Geltungsbereich des NO Fischereigesetzes 2001 und darfen nur mit Zustimmung des FischereiausObungs\nberechtigten entnommen werden",
-    "number": "70"
+    "id": 70,
+    "number": 70,
+    "topic": "recht",
+    "question": "Brauchen Sie die Zustimmung des Fischereiausübungsberechtigten, um Fischnährtiere aus einem Fischwasser zu entnehmen?",
+    "answer": "Fischnährtiere unterliegen dem Geltungsbereich des NÖ Fischereigesetzes 2001 und dürfen nur mit Zustimmung des Fischereiausübungs berechtigten entnommen werden"
   },
   {
-    "question": "darf der EigentOmer eines Fischwassers (Beispiel: umzaunter Schottersee) Wasserpflanzen durch Aussetzen von\nGraskarpfen (Amur) bekampfen?",
-    "answer": "Nein, er braucht jedenfalls die Bewilligung des NO Landesfischereiverbandes",
-    "number": "71"
+    "id": 71,
+    "number": 71,
+    "topic": "recht",
+    "question": "Darf der Eigentümer eines Fischwassers (Beispiel: umzäunter Schottersee) Wasserpflanzen durch Aussetzen von Graskarpfen (Amur) bekämpfen?",
+    "answer": "Nein, er braucht jedenfalls die Bewilligung des NÖ Landesfischereiverbandes"
   },
   {
-    "question": "darf ein 12 Jahre alter Fischergast alleine die Fischerei ausOben?",
-    "answer": "UnmOndige benatigen eine Lizenz und darfen nur unter Aufsicht und Anwesenheit einer volljahrigen Person fischen, die selbst gOltige\nFischereidokumente mit sich fOhrt",
-    "number": "72"
+    "id": 72,
+    "number": 72,
+    "topic": "recht",
+    "question": "Darf ein 12 Jahre alter Fischergast alleine die Fischerei ausüben?",
+    "answer": "Unmündige benötigen eine Lizenz und dürfen nur unter Aufsicht und Anwesenheit einer volljährigen Person fischen, die selbst gültige Fischereidokumente mit sich führt"
   },
   {
-    "question": "darfen Sie in Teichen, die zur landwirtschaftlich- tierzOchterischen Produktion von Speisefischen verwendet\nwerden, mit einer Harpune fischen?",
-    "answer": "Nein, dos Verbot des Fischens mit Harpune gilt ouch hier",
-    "number": "73"
+    "id": 73,
+    "number": 73,
+    "topic": "recht",
+    "question": "Dürfen Sie in Teichen, die zur landwirtschaftlich-tierzüchterischen Produktion von Speisefischen verwendet werden, mit einer Harpune fischen?",
+    "answer": "Nein, das Verbot des Fischens mit Harpune gilt auch hier"
   },
   {
-    "question": "darf der FischereiausObungsberechtigte jeder Person eine Fischergastkarte ausstellen?",
-    "answer": "Nein, der Fischergast muss dem Fischerei- ausObungsberechtigten seine fischereifachliche Eignung glaubhaft machen",
-    "number": "75"
+    "id": 75,
+    "number": 75,
+    "topic": "recht",
+    "question": "Darf der Fischereiausübungsberechtigte jeder Person eine Fischergastkarte ausstellen?",
+    "answer": "Nein, der Fischergast muss dem Fischereiausübungsberechtigten seine fischereifachliche Eignung glaubhaft machen"
   },
   {
-    "question": "Wer ist ein FischereiausObungsberechtigter?",
-    "answer": "Der Besitzer eines Fischwassers (Fischerei- berechtigter), der sein Fischwasser selbst bewirtschaftet; wenn er es verpachtet, sein Pachter",
-    "number": "76"
+    "id": 76,
+    "number": 76,
+    "topic": "recht",
+    "question": "Wer ist ein Fischereiausübungsberechtigter?",
+    "answer": "Der Besitzer eines Fischwassers (Fischereiberechtigter), der sein Fischwasser selbst bewirtschaftet; wenn er es verpachtet, sein Pächter"
   },
   {
+    "id": 77,
+    "number": 77,
+    "topic": "recht",
     "question": "Wer ist ein Fischergast?",
-    "answer": "Jemand, dem der FischereiausObungs- berechtigte die Erlaubnis zum Fischen (Lizenz) erteilt hat",
-    "number": "77"
+    "answer": "Jemand, dem der Fischereiausübungsberechtigte die Erlaubnis zum Fischen (Lizenz) erteilt hat"
   },
   {
+    "id": 78,
+    "number": 78,
+    "topic": "biologie",
     "question": "Wie nimmt der Fisch Bewegungen im Wasser wahr?",
-    "answer": "Mit dem Seitenlinienorgan",
-    "number": "78"
+    "answer": "Mit dem Seitenlinienorgan"
   },
   {
-    "question": "Zu welcher Gruppe zahlen die heimischen Fische?",
-    "answer": "Zu den Wirbeltieren",
-    "number": "79"
+    "id": 79,
+    "number": 79,
+    "topic": "biologie",
+    "question": "Zu welcher Gruppe zählen die heimischen Fische?",
+    "answer": "Zu den Wirbeltieren"
   },
   {
+    "id": 80,
+    "number": 80,
+    "topic": "biologie",
     "question": "Durch welche Organe atmen die Fische?",
-    "answer": "Durch die Kiemen",
-    "number": "80"
+    "answer": "Durch die Kiemen"
   },
   {
-    "question": "Was ist an der Korperform eines Fisches zu erkennen?",
-    "answer": "Die Anpassung an den Lebensraum",
-    "number": "81"
+    "id": 81,
+    "number": 81,
+    "topic": "biologie",
+    "question": "Was ist an der Körperform eines Fisches zu erkennen?",
+    "answer": "Die Anpassung an den Lebensraum"
   },
   {
-    "question": "Welche Korperformen von Fischen gibt es (beispielsweise)?",
-    "answer": "HochrOckige Form, Schlangenform",
-    "number": "82"
+    "id": 82,
+    "number": 82,
+    "topic": "biologie",
+    "question": "Welche Körperformen von Fischen gibt es (beispielsweise)?",
+    "answer": "Hochrückige Form, Schlangenform"
   },
   {
-    "question": "Wie ist ein Fischkorper gegliedert?",
-    "answer": "Kopf, Rumpf, Schwanz",
-    "number": "83"
+    "id": 83,
+    "number": 83,
+    "topic": "biologie",
+    "question": "Wie ist ein Fischkörper gegliedert?",
+    "answer": "Kopf, Rumpf, Schwanz"
   },
   {
+    "id": 84,
+    "number": 84,
+    "topic": "biologie",
     "question": "Welche Flossen gibt es bei Fischen (beispielsweise)?",
-    "answer": "Brustflossen, ROckenflossen",
-    "number": "84"
+    "answer": "Brustflossen, Rückenflossen"
   },
   {
+    "id": 85,
+    "number": 85,
+    "topic": "biologie",
     "question": "Welche Flosse gibt es nur bei Salmoniden, Aschen und Renken?",
-    "answer": "Fettflosse",
-    "number": "85"
+    "answer": "Fettflosse"
   },
   {
+    "id": 86,
+    "number": 86,
+    "topic": "biologie",
     "question": "Welche paarigen Flossen gibt es bei Fischen?",
-    "answer": "Brustflossen und Bauchflossen",
-    "number": "86"
+    "answer": "Brustflossen und Bauchflossen"
   },
   {
+    "id": 87,
+    "number": 87,
+    "topic": "biologie",
     "question": "Welche unpaarigen Flossen gibt es bei Fischen (beispielsweise)?",
-    "answer": "ROckenflosse und Schwanzflosse",
-    "number": "87"
+    "answer": "Rückenflosse und Schwanzflosse"
   },
   {
+    "id": 88,
+    "number": 88,
+    "topic": "biologie",
     "question": "Welche Funktionen haben die paarigen Flossen?",
-    "answer": "Sie dienen zur Steuerung und zum Bremsen",
-    "number": "88"
+    "answer": "Sie dienen zur Steuerung und zum Bremsen"
   },
   {
+    "id": 89,
+    "number": 89,
+    "topic": "biologie",
     "question": "Welche Funktion haben die unpaarigen Flossen?",
-    "answer": "Sie dienen hauptsachlich zur Fortbewegung",
-    "number": "89"
+    "answer": "Sie dienen hauptsächlich zur Fortbewegung"
   },
   {
+    "id": 90,
+    "number": 90,
+    "topic": "biologie",
     "question": "Welche Maulformen gibt es bei Fischen?",
-    "answer": "oberstandig, unterstandig, endstandig, ROsselmaul",
-    "number": "90"
+    "answer": "Oberständig, unterständig, endständig, Rüsselmaul"
   },
   {
+    "id": 91,
+    "number": 91,
+    "topic": "biologie",
     "question": "Welches Maul hat der Karpfen?",
-    "answer": "ROsselmaul",
-    "number": "91"
+    "answer": "Rüsselmaul"
   },
   {
-    "question": "Wie ist dos Maul der Barbe?",
-    "answer": "Unterstandig",
-    "number": "92"
+    "id": 92,
+    "number": 92,
+    "topic": "biologie",
+    "question": "Wie ist das Maul der Barbe?",
+    "answer": "Unterständig"
   },
   {
-    "question": "Wo nehmen Fische mit unterstandigem Maul hauptsachlich Nahrung auf?",
-    "answer": "Vom Gewassergrund",
-    "number": "94"
+    "id": 94,
+    "number": 94,
+    "topic": "biologie",
+    "question": "Wo nehmen Fische mit unterständigem Maul hauptsächlich Nahrung auf?",
+    "answer": "Vom Gewässergrund"
   },
   {
+    "id": 95,
+    "number": 95,
+    "topic": "biologie",
     "question": "Welche Funktion hat der Hautschleim der Fische?",
-    "answer": "Schutz vor Viren, Pilzen und Bakterien",
-    "number": "95"
+    "answer": "Schutz vor Viren, Pilzen und Bakterien"
   },
   {
-    "question": "Warum sollen lebende Fische nicht mit trockenen Handen angefasst werden?",
-    "answer": "Es kann dadurch zu einer Verletzung der Schleimschicht kommen, wodurch diese krank\nwerden konnen",
-    "number": "96"
+    "id": 96,
+    "number": 96,
+    "topic": "biologie",
+    "question": "Warum sollen lebende Fische nicht mit trockenen Händen angefasst werden?",
+    "answer": "Es kann dadurch zu einer Verletzung der Schleimschicht kommen, wodurch diese krank werden können"
   },
   {
+    "id": 97,
+    "number": 97,
+    "topic": "biologie",
     "question": "Welche Schuppenarten kennen Sie?",
-    "answer": "Rundschuppen, Kammschuppen",
-    "number": "97"
+    "answer": "Rundschuppen, Kammschuppen"
   },
   {
-    "question": "An welchen Teilen des Fischkorpers kann dos Alter des Fisches festgestellt werden?",
-    "answer": "An den Schuppen und Gehorknochelchen",
-    "number": "98"
+    "id": 98,
+    "number": 98,
+    "topic": "biologie",
+    "question": "An welchen Teilen des Fischkörpers kann das Alter des Fisches festgestellt werden?",
+    "answer": "An den Schuppen und Gehörknöchelchen"
   },
   {
+    "id": 99,
+    "number": 99,
+    "topic": "biologie",
     "question": "Welche Fischart besitzt sehr kleine Schuppen?",
-    "answer": "Aalrutte",
-    "number": "99"
+    "answer": "Aalrutte"
   },
   {
+    "id": 100,
+    "number": 100,
+    "topic": "biologie",
     "question": "Welche Fischart besitzt keine Schuppen?",
-    "answer": "Weis",
-    "number": "100"
+    "answer": "Wels"
   },
   {
-    "question": "Welche Temperatur hat der Fischkorper?",
-    "answer": "Fische sind wechselwarme Tiere und nehmen die Temperatur des Wassers an",
-    "number": "101"
+    "id": 101,
+    "number": 101,
+    "topic": "biologie",
+    "question": "Welche Temperatur hat der Fischkörper?",
+    "answer": "Fische sind wechselwarme Tiere und nehmen die Temperatur des Wassers an"
   },
   {
+    "id": 102,
+    "number": 102,
+    "topic": "biologie",
     "question": "Wo befinden sich die Kiemen bei den Fischen?",
-    "answer": "Durch den Kiemendeckel gesch0tzt auf dem Kiemenbogen",
-    "number": "102"
+    "answer": "Durch den Kiemendeckel geschützt auf dem Kiemenbogen"
   },
   {
+    "id": 103,
+    "number": 103,
+    "topic": "biologie",
     "question": "Wie erkennt man Sauerstoffnot bei Fischen?",
-    "answer": "An den schnellen Bewegungen der Kiemendeckel und dem Luftschnappen an der Wasseroberflache",
-    "number": "103"
+    "answer": "An den schnellen Bewegungen der Kiemendeckel und dem Luftschnappen an der Wasseroberfläche"
   },
   {
+    "id": 104,
+    "number": 104,
+    "topic": "biologie",
     "question": "Wozu dient die Schwimmblase?",
-    "answer": "Zurn Druckausgleich in verschiedenen Wassertiefen",
-    "number": "104"
+    "answer": "Zum Druckausgleich in verschiedenen Wassertiefen"
   },
   {
-    "question": "Welche Besonderheiten weist dos Fischauge auf?",
-    "answer": "Es hat keine Augenlider",
-    "number": "105"
+    "id": 105,
+    "number": 105,
+    "topic": "biologie",
+    "question": "Welche Besonderheiten weist das Fischauge auf?",
+    "answer": "Es hat keine Augenlider"
   },
   {
-    "question": "Wozu dient bei Fischen dos Seitenlinienorgan?",
-    "answer": "Zur Wahrnehmung von Druckwellen und Hindernissen im Wasser",
-    "number": "106"
+    "id": 106,
+    "number": 106,
+    "topic": "biologie",
+    "question": "Wozu dient bei Fischen das Seitenlinienorgan?",
+    "answer": "Zur Wahrnehmung von Druckwellen und Hindernissen im Wasser"
   },
   {
+    "id": 107,
+    "number": 107,
+    "topic": "biologie",
     "question": "Wozu dienen Barteln?",
-    "answer": "Zurn Ertasten von Nahrung",
-    "number": "107"
+    "answer": "Zum Ertasten von Nahrung"
   },
   {
+    "id": 108,
+    "number": 108,
+    "topic": "biologie",
     "question": "Wie nennt man die Eier von Fischen?",
-    "answer": "Rogen",
-    "number": "108"
+    "answer": "Rogen"
   },
   {
-    "question": "Wie werden mannliche Fische genannt?",
-    "answer": "Milchner",
-    "number": "109"
+    "id": 109,
+    "number": 109,
+    "topic": "biologie",
+    "question": "Wie werden männliche Fische genannt?",
+    "answer": "Milchner"
   },
   {
+    "id": 110,
+    "number": 110,
+    "topic": "biologie",
     "question": "Wie werden weibliche Fische genannt?",
-    "answer": "Rogner",
-    "number": "110"
+    "answer": "Rogner"
   },
   {
+    "id": 111,
+    "number": 111,
+    "topic": "biologie",
     "question": "Was sind Kieslaicher?",
-    "answer": "Fische, die auf kiesigem Grund ablaichen",
-    "number": "111"
+    "answer": "Fische, die auf kiesigem Grund ablaichen"
   },
   {
+    "id": 112,
+    "number": 112,
+    "topic": "biologie",
     "question": "Wie laichen Krautlaicher?",
-    "answer": "Die klebrigen Eier werden an Wasserpflanzen abgestreift",
-    "number": "112"
+    "answer": "Die klebrigen Eier werden an Wasserpflanzen abgestreift"
   },
   {
+    "id": 113,
+    "number": 113,
+    "topic": "biologie",
     "question": "Warum wandern Fische?",
-    "answer": "Zurn Erreichen der Laichplatze und zur Nahrungssuche",
-    "number": "113"
+    "answer": "Zum Erreichen der Laichplätze und zur Nahrungssuche"
   },
   {
+    "id": 114,
+    "number": 114,
+    "topic": "biologie",
     "question": "Welche Fische sind Kieslaicher?",
-    "answer": "Bachforellen, Huchen",
-    "number": "114"
+    "answer": "Bachforellen, Huchen"
   },
   {
+    "id": 115,
+    "number": 115,
+    "topic": "biologie",
     "question": "Welche Fische sind Krautlaicher?",
-    "answer": "Karpfen, Brachsen",
-    "number": "115"
+    "answer": "Karpfen, Brachsen"
   },
   {
+    "id": 116,
+    "number": 116,
+    "topic": "biologie",
     "question": "Welche Fische sind Winterlaicher?",
-    "answer": "Bachforellen, Aalrutten",
-    "number": "116"
+    "answer": "Bachforellen, Aalrutten"
   },
   {
-    "question": "Welche MaBnahmen konnen dos Angebot an Laichplatzen verbessern?",
-    "answer": "Strukturverbesserungen im Fluss und R0ckbau der Flusslandschaft",
-    "number": "117"
+    "id": 117,
+    "number": 117,
+    "topic": "biologie",
+    "question": "Welche Maßnahmen können das Angebot an Laichplätzen verbessern?",
+    "answer": "Strukturverbesserungen im Fluss und Rückbau der Flusslandschaft"
   },
   {
+    "id": 119,
+    "number": 119,
+    "topic": "arten",
     "question": "Welche ist die artenreichste Familie der heimischen Fische?",
-    "answer": "Karpfenartige",
-    "number": "119"
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt die Schleie?",
-    "answer": "Karpfenartige",
-    "number": "120"
+    "id": 120,
+    "number": 120,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Schleie?",
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt dos Aitel?",
-    "answer": "Karpfenartige",
-    "number": "121"
+    "id": 121,
+    "number": 121,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt das Aitel?",
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt die Elritze?",
-    "answer": "Karpfenartige",
-    "number": "122"
+    "id": 122,
+    "number": 122,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Elritze?",
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt die Rotfeder?",
-    "answer": "Karpfenartige",
-    "number": "123"
+    "id": 123,
+    "number": 123,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Rotfeder?",
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt die Nase?",
-    "answer": "Karpfenartige",
-    "number": "124"
+    "id": 124,
+    "number": 124,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Nase?",
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt die Barbe?",
-    "answer": "Karpfenartige",
-    "number": "125"
+    "id": 125,
+    "number": 125,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Barbe?",
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt die Karausche?",
-    "answer": "Karpfenartige",
-    "number": "126"
+    "id": 126,
+    "number": 126,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Karausche?",
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt die Brachse?",
-    "answer": "Karpfenartige",
-    "number": "127"
+    "id": 127,
+    "number": 127,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Brachse?",
+    "answer": "Karpfenartige"
   },
   {
-    "question": "Zu welcher Familie zahlt die Aalrutte?",
-    "answer": "Dorschartige",
-    "number": "128"
+    "id": 128,
+    "number": 128,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Aalrutte?",
+    "answer": "Dorschartige"
   },
   {
-    "question": "Zu welcher Familie zahlt der Flussbarsch?",
-    "answer": "Barschartige",
-    "number": "129"
+    "id": 129,
+    "number": 129,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt der Flussbarsch?",
+    "answer": "Barschartige"
   },
   {
-    "question": "Zu welcher Familie zahlt der Zander?",
-    "answer": "Barschartige",
-    "number": "130"
+    "id": 130,
+    "number": 130,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt der Zander?",
+    "answer": "Barschartige"
   },
   {
-    "question": "Welche Gewasserart bevorzugt der Zander?",
-    "answer": "Er bevorzugt warme Gewasser mit hartem Grund und getrubtem Wasser",
-    "number": "131"
+    "id": 131,
+    "number": 131,
+    "topic": "arten",
+    "question": "Welche Gewässerart bevorzugt der Zander?",
+    "answer": "Er bevorzugt warme Gewässer mit hartem Grund und getrübtem Wasser"
   },
   {
+    "id": 132,
+    "number": 132,
+    "topic": "arten",
     "question": "Was ist der bevorzugte Lebensraum der Bachforelle aus?",
-    "answer": "Sauerstoffreiche, sommerkuhle Bache und FIOsse mit grobem Substrat",
-    "number": "132"
+    "answer": "Sauerstoffreiche, sommerkühle Bäche und Flüsse mit grobem Substrat"
   },
   {
+    "id": 133,
+    "number": 133,
+    "topic": "arten",
     "question": "Wie werden Karpfen und Karausche unterschieden?",
-    "answer": "Die Karausche hat keine Barteln",
-    "number": "133"
+    "answer": "Die Karausche hat keine Barteln"
   },
   {
-    "question": "Welche Fischart erreicht GroBen Ober 2 m?",
-    "answer": "Weis",
-    "number": "134"
+    "id": 134,
+    "number": 134,
+    "topic": "arten",
+    "question": "Welche Fischart erreicht Größen über 2 m?",
+    "answer": "Wels"
   },
   {
+    "id": 135,
+    "number": 135,
+    "topic": "arten",
     "question": "Welche Maulform hat der Sterlet?",
-    "answer": "Schnauzenartig mit vier Bartfaden",
-    "number": "135"
+    "answer": "Schnauzenartig mit vier Bartfäden"
   },
   {
-    "question": "Welches Merkmal ist fur den Weis charakteristisch?",
-    "answer": "GroBer breiter Kopf mit zwei langen Barteln am\nOberkiefer und vier kurzen Barteln am Unterkiefer",
-    "number": "136"
+    "id": 136,
+    "number": 136,
+    "topic": "arten",
+    "question": "Welches Merkmal ist für den Wels charakteristisch?",
+    "answer": "Großer breiter Kopf mit zwei langen Barteln am Überkiefer und vier kurzen Barteln am Unterkiefer"
   },
   {
-    "question": "Welche Gewasser sind fur Maranen (Renken, Felchen) typisch?",
-    "answer": "Klare, tiefe und kuhle Seen",
-    "number": "137"
+    "id": 137,
+    "number": 137,
+    "topic": "arten",
+    "question": "Welche Gewässer sind für Maranen (Renken, Felchen) typisch?",
+    "answer": "Klare, tiefe und kühle Seen"
   },
   {
+    "id": 138,
+    "number": 138,
+    "topic": "arten",
     "question": "Was ist ein typisches Merkmal der Asche?",
-    "answer": "Hohe, lange ROckenflosse (Fahne)",
-    "number": "138"
+    "answer": "Hohe, lange Rückenflosse (Fahne)"
   },
   {
+    "id": 139,
+    "number": 139,
+    "topic": "arten",
     "question": "Welchen Lebensraum bevorzugt der Hecht?",
-    "answer": "Klare, deckungsreiche Seen, Teiche und FIOsse",
-    "number": "139"
+    "answer": "Klare, deckungsreiche Seen, Teiche und Flüsse"
   },
   {
+    "id": 140,
+    "number": 140,
+    "topic": "arten",
     "question": "Welchen Lebensraum bevorzugt die Barbe?",
-    "answer": "FlieBgewasser mit Schottergrund",
-    "number": "140"
+    "answer": "Fließgewässer mit Schottergrund"
   },
   {
-    "question": "Wodurch !assen sich Rotauge und Rotfeder unterscheiden?",
-    "answer": "Durch die Lage der ROcken- und Bauchflossen zueinander",
-    "number": "141"
+    "id": 141,
+    "number": 141,
+    "topic": "arten",
+    "question": "Wodurch lassen sich Rotauge und Rotfeder unterscheiden?",
+    "answer": "Durch die Lage der Rücken- und Bauchflossen zueinander"
   },
   {
+    "id": 142,
+    "number": 142,
+    "topic": "arten",
     "question": "Was ist ein typisches Merkmal der Nase?",
-    "answer": "Ein stark unterstandiges Maul mit scharfkantigen Maulrandern",
-    "number": "142"
+    "answer": "Ein stark unterständiges Maul mit scharfkantigen Maulrändern"
   },
   {
+    "id": 143,
+    "number": 143,
+    "topic": "arten",
     "question": "Was ist ein typisches Merkmal der Barbe?",
-    "answer": "Wulstiges, unterstandiges Maul mit vier Barteln",
-    "number": "143"
+    "answer": "Wulstiges, unterständiges Maul mit vier Barteln"
   },
   {
-    "question": "Welche Korperform hat die Brachse?",
-    "answer": "Hochruckig",
-    "number": "144"
+    "id": 144,
+    "number": 144,
+    "topic": "arten",
+    "question": "Welche Körperform hat die Brachse?",
+    "answer": "Hochrückig"
   },
   {
-    "question": "Wie viele Barteln hat der Weis?",
-    "answer": "Zwei lange Barteln am Oberkiefer und vier kurzere Barteln auf der Kopfunterseite",
-    "number": "146"
+    "id": 146,
+    "number": 146,
+    "topic": "arten",
+    "question": "Wie viele Barteln hat der Wels?",
+    "answer": "Zwei lange Barteln am Überkiefer und vier kürzere Barteln auf der Kopfunterseite"
   },
   {
+    "id": 147,
+    "number": 147,
+    "topic": "arten",
     "question": "Welches Organ fehlt bei der Koppe?",
-    "answer": "Schwimmblase",
-    "number": "147"
+    "answer": "Schwimmblase"
   },
   {
+    "id": 148,
+    "number": 148,
+    "topic": "arten",
     "question": "Was ist die Urform des Karpfens?",
-    "answer": "Wildkarpfen (Schuppenkarpfen)",
-    "number": "148"
+    "answer": "Wildkarpfen (Schuppenkarpfen)"
   },
   {
+    "id": 149,
+    "number": 149,
+    "topic": "arten",
     "question": "Hat die Aalrutte Barteln?",
-    "answer": "Einen einzelnen Bartfaden am Unterkiefer",
-    "number": "149"
+    "answer": "Einen einzelnen Bartfaden am Unterkiefer"
   },
   {
+    "id": 150,
+    "number": 150,
+    "topic": "arten",
     "question": "Was ist ein typisches Merkmal von Barschen?",
-    "answer": "Zwei getrennte R0ckenflossen",
-    "number": "150"
+    "answer": "Zwei getrennte Rückenflossen"
   },
   {
-    "question": "Welche Krebsart 0berwiegt in unseren Gewassern?",
-    "answer": "Signalkrebs",
-    "number": "151"
+    "id": 151,
+    "number": 151,
+    "topic": "arten",
+    "question": "Welche Krebsart überwiegt in unseren Gewässern?",
+    "answer": "Signalkrebs"
   },
   {
-    "question": "Welche Fische sind weder heimisch noch eingeburgert?",
-    "answer": "Tolstolop, Amur",
-    "number": "152"
+    "id": 152,
+    "number": 152,
+    "topic": "arten",
+    "question": "Welche Fische sind weder heimisch noch eingebürgert?",
+    "answer": "Tolstolob, Amur"
   },
   {
+    "id": 153,
+    "number": 153,
+    "topic": "arten",
     "question": "Wie wird der Karpfen sicher erkannt?",
-    "answer": "An seinem vorstulpbaren Maul und seinen vier Barteln",
-    "number": "153"
+    "answer": "An seinem vorstülpbaren Maul und seinen vier Barteln"
   },
   {
+    "id": 154,
+    "number": 154,
+    "topic": "arten",
     "question": "Wann und wo laichen Nasen?",
-    "answer": "Im Fruhjahr nach Wanderung auf Kiesgrund",
-    "number": "154"
+    "answer": "Im Frühjahr nach Wanderung auf Kiesgrund"
   },
   {
-    "question": "Wie viele R0ckenflossen hat der Hecht?",
-    "answer": "Er hat eine weit nach hinten versetzte R0ckenflosse",
-    "number": "155"
+    "id": 155,
+    "number": 155,
+    "topic": "arten",
+    "question": "Wie viele Rückenflossen hat der Hecht?",
+    "answer": "Er hat eine weit nach hinten versetzte Rückenflosse"
   },
   {
-    "question": "Was ist Ober die Beschuppung der Schleie zu sagen?",
-    "answer": "Sehr kleine, unter der sehr schleimigen Oberhaut liegende Schuppen",
-    "number": "156"
+    "id": 156,
+    "number": 156,
+    "topic": "arten",
+    "question": "Was ist über die Beschuppung der Schleie zu sagen?",
+    "answer": "Sehr kleine, unter der sehr schleimigen Überhaut liegende Schuppen"
   },
   {
-    "question": "Ernahren sich Hechte nur von Fischen?",
-    "answer": "Nein, sie fressen ouch andere kleine Wassertiere wie beispielsweise Frosche",
-    "number": "157"
+    "id": 157,
+    "number": 157,
+    "topic": "arten",
+    "question": "Ernähren sich Hechte nur von Fischen?",
+    "answer": "Nein, sie fressen auch andere kleine Wassertiere wie beispielsweise Frösche"
   },
   {
+    "id": 158,
+    "number": 158,
+    "topic": "arten",
     "question": "Was ist der Laichausschlag?",
-    "answer": "Ober Kopf und Karper verteilte Knotchen, die\nbei manchen Karpfenartigen in der Laichzeit auftreten.",
-    "number": "158"
+    "answer": "Über Kopf und Körper verteilte Knötchen, die bei manchen Karpfenartigen in der Laichzeit auftreten."
   },
   {
-    "question": "Wovon ernahrt sich der Schied hauptsachlich?",
-    "answer": "Von Fischen und kleinen Wassertieren",
-    "number": "159"
+    "id": 159,
+    "number": 159,
+    "topic": "arten",
+    "question": "Wovon ernährt sich der Schied hauptsächlich?",
+    "answer": "Von Fischen und kleinen Wassertieren"
   },
   {
-    "question": "Woran sind krankheitsverdachtige Fische im Wasser zu erkennen?",
-    "answer": "Fisch schwimmt in Ufernahe und reagiert nicht",
-    "number": "160"
+    "id": 160,
+    "number": 160,
+    "topic": "arten",
+    "question": "Woran sind krankheitsverdächtige Fische im Wasser zu erkennen?",
+    "answer": "Fisch schwimmt in Ufernähe und reagiert nicht"
   },
   {
+    "id": 161,
+    "number": 161,
+    "topic": "arten",
     "question": "Was ist ein Fischegel?",
-    "answer": "Ein Fischparasit",
-    "number": "161"
+    "answer": "Ein Fischparasit"
   },
   {
+    "id": 162,
+    "number": 162,
+    "topic": "arten",
     "question": "Was ist bei der Wahl der Fangmittel zu beachten?",
-    "answer": "Die richtige Starke des Angelgerates fur den zu erwartenden Fisch",
-    "number": "162"
+    "answer": "Die richtige Stärke des Angelgerätes für den zu erwartenden Fisch"
   },
   {
-    "question": "Wie totet man einen Fisch weidgerecht?",
-    "answer": "Der Fisch wird durch mehrere Schlage auf den Hinterkopf zuerst betaubt und dann mittels Kiemenschnitt oder Herzstich getotet",
-    "number": "163"
+    "id": 163,
+    "number": 163,
+    "topic": "arten",
+    "question": "Wie tötet man einen Fisch weidgerecht?",
+    "answer": "Der Fisch wird durch mehrere Schläge auf den Hinterkopf zuerst betäubt und dann mittels Kiemenschnitt oder Herzstich getötet"
   },
   {
-    "question": "Was ist beim Zurucksetzen eines Fisches zu beachten?",
-    "answer": "Nur mit nassen Handen und nie krampfhaft halten",
-    "number": "164"
+    "id": 164,
+    "number": 164,
+    "topic": "arten",
+    "question": "Was ist beim Zurücksetzen eines Fisches zu beachten?",
+    "answer": "Nur mit nassen Händen und nie krampfhaft halten"
   },
   {
+    "id": 165,
+    "number": 165,
+    "topic": "arten",
     "question": "Was machen Sie mit einem Fisch, den Sie nicht eindeutig erkennen?",
-    "answer": "lch setze ihn unverzuglich schonend zuruck",
-    "number": "165"
+    "answer": "Ich setze ihn unverzüglich schonend zurück"
   },
   {
-    "question": "Welcher der folgenden Fische hat harte Maulrander?",
-    "answer": "Nase",
-    "number": "167"
+    "id": 167,
+    "number": 167,
+    "topic": "arten",
+    "question": "Welcher der folgenden Fische hat harte Maulränder?",
+    "answer": "Nase"
   },
   {
-    "question": "Die Korperform der Brachse ist\t?",
-    "answer": "hochrOckig",
-    "number": "168"
+    "id": 168,
+    "number": 168,
+    "topic": "arten",
+    "question": "Die Körperform der Brachse ist?",
+    "answer": "Hochrückig"
   },
   {
+    "id": 169,
+    "number": 169,
+    "topic": "arten",
     "question": "Wie unterscheidet man einen juvenilen Rapfen von der Laube?",
-    "answer": "Bei Draufsicht auf den Kopf Oberragt beim Schied der Unterkiefer den Oberkiefer deutlich",
-    "number": "169"
+    "answer": "Bei Draufsicht auf den Kopf überragt beim Schied der Unterkiefer den Überkiefer deutlich"
   },
   {
+    "id": 170,
+    "number": 170,
+    "topic": "arten",
     "question": "Welche Fischart ist ein Raubfisch?",
-    "answer": "Rapfen",
-    "number": "170"
+    "answer": "Rapfen"
   },
   {
-    "question": "Welche Fischart ist weder heimisch noch eingebOrgert?",
-    "answer": "Nackthalsgrundel",
-    "number": "171"
+    "id": 171,
+    "number": 171,
+    "topic": "arten",
+    "question": "Welche Fischart ist weder heimisch noch eingebürgert?",
+    "answer": "Nackthalsgrundel"
   },
   {
+    "id": 172,
+    "number": 172,
+    "topic": "arten",
     "question": "Was ist ein Querder?",
-    "answer": "Eine Larve des Bachneunauges",
-    "number": "172"
+    "answer": "Eine Larve des Bachneunauges"
   },
   {
+    "id": 173,
+    "number": 173,
+    "topic": "arten",
     "question": "Wann laicht die Bachforelle?",
-    "answer": "Im Winter",
-    "number": "173"
+    "answer": "Im Winter"
   },
   {
+    "id": 174,
+    "number": 174,
+    "topic": "arten",
     "question": "Welche Fischart laicht im Freiwasser?",
-    "answer": "Renke",
-    "number": "174"
+    "answer": "Renke"
   },
   {
+    "id": 175,
+    "number": 175,
+    "topic": "arten",
     "question": "Wann laicht die Asche?",
-    "answer": "Im FrOhjahr",
-    "number": "175"
+    "answer": "Im Frühjahr"
   },
   {
-    "question": "Zu welcher Familie zahlt die Koppe?",
-    "answer": "Koppen",
-    "number": "176"
+    "id": 176,
+    "number": 176,
+    "topic": "arten",
+    "question": "Zu welcher Familie zählt die Koppe?",
+    "answer": "Koppen"
   },
   {
-    "question": "Welche Fischart weist dunkle Langsstreifen an der Seite auf?",
-    "answer": "Schratzer",
-    "number": "177"
+    "id": 177,
+    "number": 177,
+    "topic": "arten",
+    "question": "Welche Fischart weist dunkle Längsstreifen an der Seite auf?",
+    "answer": "Schratzer"
   },
   {
-    "question": "An welchem Merkmal lassen sich\nSeesaibling und Bachsaibling unterscheiden?",
-    "answer": "Brust-, Bauch- und Afterflossen sind beim\nSeesaibling am Vorderrand weiB gesaumt, beim Bachsaibling weiB und schwarz",
-    "number": "178"
+    "id": 178,
+    "number": 178,
+    "topic": "arten",
+    "question": "An welchem Merkmal lassen sich Seesaibling und Bachsaibling unterscheiden?",
+    "answer": "Brust-, Bauch- und Afterflossen sind beim Seesaibling am Vorderrand weiß gesäumt, beim Bachsaibling weiß und schwarz"
   },
   {
-    "question": "Welche Korperfarbung weisen ausgewachsene, laichreife Huchen auf?",
-    "answer": "Rostbraune Farbung des Korpers",
-    "number": "179"
+    "id": 179,
+    "number": 179,
+    "topic": "arten",
+    "question": "Welche Körperfärbung weisen ausgewachsene, laichreife Huchen auf?",
+    "answer": "Rostbräune Färbung des Körpers"
   },
   {
-    "question": "Zu welcher Jahreszeit laicht der Weis?",
-    "answer": "Im Sommer",
-    "number": "180"
+    "id": 180,
+    "number": 180,
+    "topic": "arten",
+    "question": "Zu welcher Jahreszeit laicht der Wels?",
+    "answer": "Im Sommer"
   },
   {
+    "id": 181,
+    "number": 181,
+    "topic": "arten",
     "question": "Welche Schuppenform hat der Zander?",
-    "answer": "Kammschuppen",
-    "number": "181"
+    "answer": "Kammschuppen"
   },
   {
+    "id": 182,
+    "number": 182,
+    "topic": "arten",
     "question": "Zu welcher Jahreszeit laicht der Hecht?",
-    "answer": "Im Fruhling",
-    "number": "182"
+    "answer": "Im Frühling"
   },
   {
-    "question": "Wo halt sich der Hecht bevorzugt auf?",
-    "answer": "Im Uferbereich",
-    "number": "183"
+    "id": 183,
+    "number": 183,
+    "topic": "arten",
+    "question": "Wo hält sich der Hecht bevorzugt auf?",
+    "answer": "Im Uferbereich"
   },
   {
+    "id": 184,
+    "number": 184,
+    "topic": "arten",
     "question": "Was ist ein Blankaal?",
-    "answer": "Ein Aal, der die Laichreife erlangt hat",
-    "number": "184"
+    "answer": "Ein Aal, der die Laichreife erlangt hat"
   },
   {
+    "id": 185,
+    "number": 185,
+    "topic": "arten",
     "question": "Was ist ein Grashecht?",
-    "answer": "Junge Hechte sind teilweise fast neongrOn gefarbt und weisen helle Streifen am Karper auf, darum die Bezeichnung ,,Grashecht\".",
-    "number": "185"
+    "answer": "Junge Hechte sind teilweise fast neongrün gefärbt und weisen helle Streifen am Körper auf, darum die Bezeichnung ,,Grashecht\"."
   },
   {
+    "id": 186,
+    "number": 186,
+    "topic": "arten",
     "question": "An welchem Merkmal unterscheidet man eine Karausche vom Giebel?",
-    "answer": "Der AuBenrand der ROckenflosse ist bei der Karausche gerade bis leicht konvex, beim Giebel nach innen gewolbt",
-    "number": "186"
+    "answer": "Der Außenrand der Rückenflosse ist bei der Karausche gerade bis leicht konvex, beim Giebel nach innen gewölbt"
   },
   {
+    "id": 187,
+    "number": 187,
+    "topic": "arten",
     "question": "Welche Fischart hat keine Fettflosse?",
-    "answer": "Schratzer",
-    "number": "187"
+    "answer": "Schratzer"
   },
   {
-    "question": "Zu welcher Familie gehort der Schratzer?",
-    "answer": "Barschartige",
-    "number": "188"
+    "id": 188,
+    "number": 188,
+    "topic": "arten",
+    "question": "Zu welcher Familie gehört der Schratzer?",
+    "answer": "Barschartige"
   },
   {
+    "id": 189,
+    "number": 189,
+    "topic": "arten",
     "question": "Welche Schuppenform hat der Karpfen?",
-    "answer": "Rundschuppen",
-    "number": "189"
+    "answer": "Rundschuppen"
   },
   {
+    "id": 190,
+    "number": 190,
+    "topic": "arten",
     "question": "Wie unterscheidet man u.a. den Edelkrebs vom Signalkrebs?",
-    "answer": "Beim Edelkrebs ist die Farbung des Scheren- gelenks rotund der Panzer ist ma Big bedornt. Der Signalkrebs hat ein blau-weiBes\nScherengelenk und der Panzer ist glatt",
-    "number": "190"
+    "answer": "Beim Edelkrebs ist die Färbung des Scherengelenks rot und der Panzer ist mäßig bedornt. Der Signalkrebs hat ein blau-weißes Scherengelenk und der Panzer ist glatt"
   },
   {
-    "question": "Die Maulform der Rotfeder ist\t?",
-    "answer": "leicht oberstandig mit schrag nach oben gerichteter Maulspalte",
-    "number": "192"
+    "id": 192,
+    "number": 192,
+    "topic": "arten",
+    "question": "Die Maulform der Rotfeder ist?",
+    "answer": "Leicht oberständig mit schräg nach oben gerichteter Maulspalte"
   },
   {
+    "id": 193,
+    "number": 193,
+    "topic": "arten",
     "question": "Welche typische Form gibt es beim Zuchtkarpfen?",
-    "answer": "Lederkarpfen",
-    "number": "193"
+    "answer": "Lederkarpfen"
   },
   {
-    "question": "Wie heiBt die Urform des Schuppenkarpfens?",
-    "answer": "Wildkarpfen",
-    "number": "194"
+    "id": 194,
+    "number": 194,
+    "topic": "arten",
+    "question": "Wie heißt die Urform des Schuppenkarpfens?",
+    "answer": "Wildkarpfen"
   },
   {
-    "question": "Wie weit reicht dos Gesichtsfeld eines Fisches?",
-    "answer": "ca. 180°",
-    "number": "195"
+    "id": 195,
+    "number": 195,
+    "topic": "arten",
+    "question": "Wie weit reicht das Gesichtsfeld eines Fisches?",
+    "answer": "Ca. 180°"
   },
   {
-    "question": "Welche Organe eines Fisches sind ungenieBbar und werden beim Ausweiden entfernt?",
-    "answer": "Niere und Gallenblase",
-    "number": "196"
+    "id": 196,
+    "number": 196,
+    "topic": "arten",
+    "question": "Welche Organe eines Fisches sind ungenießbar und werden beim Ausweiden entfernt?",
+    "answer": "Niere und Gallenblase"
   },
   {
-    "question": "Wie nennt man den Samen von mannlichen Fischen?",
-    "answer": "Milch",
-    "number": "197"
+    "id": 197,
+    "number": 197,
+    "topic": "arten",
+    "question": "Wie nennt man den Samen von männlichen Fischen?",
+    "answer": "Milch"
   },
   {
+    "id": 198,
+    "number": 198,
+    "topic": "arten",
     "question": "Was sind Gonaden?",
-    "answer": "Geschlechtsorgane",
-    "number": "198"
+    "answer": "Geschlechtsorgane"
   },
   {
-    "question": "Wo liegt dos Herz eines Fisches?",
-    "answer": "Zwischen den Brustflossen",
-    "number": "199"
+    "id": 199,
+    "number": 199,
+    "topic": "arten",
+    "question": "Wo liegt das Herz eines Fisches?",
+    "answer": "Zwischen den Brustflossen"
   },
   {
-    "question": "Wie nennt man die Flossenstrahlen in der ersten ROckenflosse eines Flussbarsches?",
-    "answer": "Stachelstrahlen",
-    "number": "200"
+    "id": 200,
+    "number": 200,
+    "topic": "arten",
+    "question": "Wie nennt man die Flossenstrahlen in der ersten Rückenflosse eines Flussbarsches?",
+    "answer": "Stachelstrahlen"
   },
   {
+    "id": 201,
+    "number": 201,
+    "topic": "arten",
     "question": "Welche Zahnform hat die Aalrutte?",
-    "answer": "Hechelzahne",
-    "number": "201"
+    "answer": "Hechelzähne"
   },
   {
+    "id": 202,
+    "number": 202,
+    "topic": "arten",
     "question": "Welche Maulform hat der Hecht?",
-    "answer": "oberstandig",
-    "number": "202"
+    "answer": "Oberständig"
   },
   {
+    "id": 203,
+    "number": 203,
+    "topic": "arten",
     "question": "Wie viele Flossen hat eine Schleie?",
-    "answer": "7",
-    "number": "203"
+    "answer": "7"
   },
   {
-    "question": "Welche in Niederosterreich nicht heimische\noder eingebOrgerte invasive Fischart kennen Sie?",
-    "answer": "Kesslergrundel",
-    "number": "204"
+    "id": 204,
+    "number": 204,
+    "topic": "arten",
+    "question": "Welche in Niederösterreich nicht heimische oder eingebürgerte invasive Fischart kennen Sie?",
+    "answer": "Kesslergrundel"
   },
   {
-    "question": "Welche in Niederosterreich nicht heimische oder eingebOrgerte Fischart kennen Sie?",
-    "answer": "Silberkarpfen",
-    "number": "205"
+    "id": 205,
+    "number": 205,
+    "topic": "arten",
+    "question": "Welche in Niederösterreich nicht heimische oder eingebürgerte Fischart kennen Sie?",
+    "answer": "Silberkarpfen"
   },
   {
-    "question": "Welche in Niederosterreich nicht heimische oder eingebOrgerte invasive Krebsart\nkennen Sie?",
-    "answer": "Kamberkrebs",
-    "number": "206"
+    "id": 206,
+    "number": 206,
+    "topic": "arten",
+    "question": "Welche in Niederösterreich nicht heimische oder eingebürgerte invasive Krebsart kennen Sie?",
+    "answer": "Kamberkrebs"
   },
   {
-    "question": "Wie unterscheidet man mannliche von weiblichen Flusskrebsen?",
-    "answer": "Beim Mannchen sind dos 1. und 2. Schwimmbeinpaar zu Begattungsgriffeln\numgebildet",
-    "number": "207"
+    "id": 207,
+    "number": 207,
+    "topic": "arten",
+    "question": "Wie unterscheidet man männliche von weiblichen Flusskrebsen?",
+    "answer": "Beim Männchen sind das 1. und 2. Schwimmbeinpaar zu Begattungsgriffeln umgebildet"
   },
   {
-    "question": "Welche Fischart ist Oberwiegend nachtaktiv?",
-    "answer": "Aal",
-    "number": "208"
+    "id": 208,
+    "number": 208,
+    "topic": "arten",
+    "question": "Welche Fischart ist überwiegend nachtaktiv?",
+    "answer": "Aal"
   },
   {
+    "id": 209,
+    "number": 209,
+    "topic": "arten",
     "question": "Wie sieht der Lebensraum der Schleie aus?",
-    "answer": "Die Schleie lebt in stehenden oder langsam\nflieBenden Gewassern mit weichem, schlammigen Grund.",
-    "number": "209"
+    "answer": "Die Schleie lebt in stehenden oder langsam fließenden Gewässern mit weichem, schlammigen Grund."
   },
   {
-    "question": "Wann laicht der Hosel?",
-    "answer": "Im FrOhjahr",
-    "number": "210"
+    "id": 210,
+    "number": 210,
+    "topic": "arten",
+    "question": "Wann laicht der Hasel?",
+    "answer": "Im Frühjahr"
   },
   {
+    "id": 211,
+    "number": 211,
+    "topic": "arten",
     "question": "Was sind ,,rheophile\" Fischarten?",
-    "answer": "Fischarten die Stromungen in Gewassern bevorzugen",
-    "number": "211"
+    "answer": "Fischarten die Strömungen in Gewässern bevorzugen"
   },
   {
-    "question": "Wovon hangt der Sauerstoffgehalt des Wassers vor allem ab?",
-    "answer": "Von der Wassertemperatur",
-    "number": "212"
+    "id": 212,
+    "number": 212,
+    "topic": "gewaesser",
+    "question": "Wovon hängt der Sauerstoffgehalt des Wassers vor allem ab?",
+    "answer": "Von der Wassertemperatur"
   },
   {
-    "question": "Welche Gewasser haben in der Regel einen hohen Sauerstoffgehalt?",
-    "answer": "Kalte Gebirgsbache",
-    "number": "213"
+    "id": 213,
+    "number": 213,
+    "topic": "gewaesser",
+    "question": "Welche Gewässer haben in der Regel einen hohen Sauerstoffgehalt?",
+    "answer": "Kalte Gebirgsbäche"
   },
   {
-    "question": "Bei welcher Temperatur kann dos Wasser am meisten Sauerstoff binden?",
-    "answer": "10°C",
-    "number": "214"
+    "id": 214,
+    "number": 214,
+    "topic": "gewaesser",
+    "question": "Bei welcher Temperatur kann das Wasser am meisten Sauerstoff binden?",
+    "answer": "10°C"
   },
   {
+    "id": 215,
+    "number": 215,
+    "topic": "gewaesser",
     "question": "Wozu dienen Fischwanderhilfen?",
-    "answer": "Um den Fischen die Umgehung von Hindernissen zu ermoglichen",
-    "number": "215"
+    "answer": "Um den Fischen die Umgehung von Hindernissen zu ermöglichen"
   },
   {
-    "question": "Sind Kocher-, Eintags- und Steinfliegen fur Fische wichtig?",
-    "answer": "Jo, es sind wichtige Fischnahrtiere",
-    "number": "216"
+    "id": 216,
+    "number": 216,
+    "topic": "gewaesser",
+    "question": "Sind Kocher-, Eintags- und Steinfliegen für Fische wichtig?",
+    "answer": "Ja, es sind wichtige Fischnährtiere"
   },
   {
-    "question": "1st GOiie (DOnger) schadlich fur Wassertiere?",
-    "answer": "Jo",
-    "number": "217"
+    "id": 217,
+    "number": 217,
+    "topic": "gewaesser",
+    "question": "Ist Gülle (Dünger) schädlich für Wassertiere?",
+    "answer": "Ja"
   },
   {
-    "question": "Welche Auswirkungen hat zu viel Nitrit (N02) im Gewasser?",
-    "answer": "Nitrit ist giftig und blockiert den Sauerstofftransport im Blut der Fische",
-    "number": "218"
+    "id": 218,
+    "number": 218,
+    "topic": "gewaesser",
+    "question": "Welche Auswirkungen hat zu viel Nitrit (NO₂) im Gewässer?",
+    "answer": "Nitrit ist giftig und blockiert den Sauerstofftransport im Blut der Fische"
   },
   {
-    "question": "Welche lnsekten sind ein wichtiger Bestandteil der Fischnahrung in einem FlieBgewasser?",
-    "answer": "Kocher-, Eintags-, Steinfliegen und deren Larven",
-    "number": "219"
+    "id": 219,
+    "number": 219,
+    "topic": "gewaesser",
+    "question": "Welche Insekten sind ein wichtiger Bestandteil der Fischnahrung in einem Fließgewässer?",
+    "answer": "Kocher-, Eintags-, Steinfliegen und deren Larven"
   },
   {
-    "question": "Welches Wasserlebewesen ist ein lndikator fur schlechte Wasserqualitat?",
-    "answer": "Der Schlammrohrenwurm",
-    "number": "220"
+    "id": 220,
+    "number": 220,
+    "topic": "gewaesser",
+    "question": "Welches Wasserlebewesen ist ein Indikator für schlechte Wasserqualität?",
+    "answer": "Der Schlammröhrenwurm"
   },
   {
+    "id": 221,
+    "number": 221,
+    "topic": "gewaesser",
     "question": "Was dient Raubfischen als Hauptnahrung?",
-    "answer": "Klein- und Jungfische",
-    "number": "221"
+    "answer": "Klein- und Jungfische"
   },
   {
+    "id": 222,
+    "number": 222,
+    "topic": "gewaesser",
     "question": "Was versteht man unter Anflugnahrung?",
-    "answer": "Landinsekten, die ins Wasser gefallen sind, bzw. auf der Wasseroberflache treiben",
-    "number": "222"
+    "answer": "Landinsekten, die ins Wasser gefallen sind, bzw. auf der Wasseroberfläche treiben"
   },
   {
-    "question": "Welche fischfressenden Tiere am Gewasser kennen Sie?",
-    "answer": "Kormoran, Graureiher, Fischotter, Gansesager",
-    "number": "223"
+    "id": 223,
+    "number": 223,
+    "topic": "gewaesser",
+    "question": "Welche fischfressenden Tiere am Gewässer kennen Sie?",
+    "answer": "Kormoran, Graureiher, Fischotter, Gänsesäger"
   },
   {
-    "question": "Welche Fischregionen gibt es in FlieBgewassern?",
-    "answer": "Forellenregion, Aschenregion, Barbenregion, Brachsenregion",
-    "number": "224"
+    "id": 224,
+    "number": 224,
+    "topic": "gewaesser",
+    "question": "Welche Fischregionen gibt es in Fließgewässern?",
+    "answer": "Forellenregion, Aschenregion, Barbenregion, Brachsenregion"
   },
   {
-    "question": "Welcher Fisch kommt haufig in der Forellenregion vor?",
-    "answer": "Koppe",
-    "number": "225"
+    "id": 225,
+    "number": 225,
+    "topic": "gewaesser",
+    "question": "Welcher Fisch kommt häufig in der Forellenregion vor?",
+    "answer": "Koppe"
   },
   {
-    "question": "Welcher Fisch ist fur den Oberlauf der meisten FlieBgewasser typisch?",
-    "answer": "Bachforelle",
-    "number": "226"
+    "id": 226,
+    "number": 226,
+    "topic": "gewaesser",
+    "question": "Welcher Fisch ist für den Oberlauf der meisten Fließgewässer typisch?",
+    "answer": "Bachforelle"
   },
   {
+    "id": 227,
+    "number": 227,
+    "topic": "gewaesser",
     "question": "Welcher Fisch kann in der Aschenregion vorkommen?",
-    "answer": "Huchen",
-    "number": "227"
+    "answer": "Huchen"
   },
   {
+    "id": 228,
+    "number": 228,
+    "topic": "gewaesser",
     "question": "Welcher Fisch kommt meist gemeinsam mit der Barbe vor?",
-    "answer": "Nase",
-    "number": "228"
+    "answer": "Nase"
   },
   {
+    "id": 229,
+    "number": 229,
+    "topic": "gewaesser",
     "question": "Welches besondere Merkmal gibt es bei Seen?",
-    "answer": "Aufbau einer Temperaturschichtung",
-    "number": "229"
+    "answer": "Aufbau einer Temperaturschichtung"
   },
   {
+    "id": 230,
+    "number": 230,
+    "topic": "gewaesser",
     "question": "Was findet man in der lichtdurchfluteten Zone eines Sees?",
-    "answer": "Wasserpflanzen",
-    "number": "230"
+    "answer": "Wasserpflanzen"
   },
   {
+    "id": 231,
+    "number": 231,
+    "topic": "gewaesser",
     "question": "In welcher Schicht ist im See in der Regel besonders viel Sauerstoff vorhanden?",
-    "answer": "In der Oberflachenschicht",
-    "number": "231"
+    "answer": "In der Oberflächenschicht"
   },
   {
-    "question": "Welcher Bereich eines Sees ist fur viele Fischarten wichtig?",
-    "answer": "Die Uferzone",
-    "number": "232"
+    "id": 232,
+    "number": 232,
+    "topic": "gewaesser",
+    "question": "Welcher Bereich eines Sees ist für viele Fischarten wichtig?",
+    "answer": "Die Uferzone"
   },
   {
+    "id": 234,
+    "number": 234,
+    "topic": "gewaesser",
     "question": "Welche Auswirkungen hat eine starke Abwasserbelastung auf Fische?",
-    "answer": "Atemschwierigkeiten durch Abnahme des Sauerstoffgehalts",
-    "number": "234"
+    "answer": "Atemschwierigkeiten durch Abnahme des Sauerstoffgehalts"
   },
   {
-    "question": "In wie viele Güteklassen werden FlieBgewasser eingeteilt?",
-    "answer": "In vier Güteklassen",
-    "number": "235"
+    "id": 235,
+    "number": 235,
+    "topic": "gewaesser",
+    "question": "In wie viele Güteklassen werden Fließgewässer eingeteilt?",
+    "answer": "In vier Güteklassen"
   },
   {
-    "question": "Welche Probleme kann die Wasserkraft- nutzung fur die Fischfauna darstellen?",
-    "answer": "Wanderhindernisse, Tod in den Turbinen, Verlust von Laichplatzen",
-    "number": "236"
+    "id": 236,
+    "number": 236,
+    "topic": "gewaesser",
+    "question": "Welche Probleme kann die Wasserkraftnutzung für die Fischfauna darstellen?",
+    "answer": "Wanderhindernisse, Tod in den Turbinen, Verlust von Laichplätzen"
   },
   {
-    "question": "Welche Probleme kann eine harte Gewasser- verbauung fur die Fische verursachen?",
-    "answer": "Verlust an Lebensraum",
-    "number": "237"
+    "id": 237,
+    "number": 237,
+    "topic": "gewaesser",
+    "question": "Welche Probleme kann eine harte Gewässerverbauung für die Fische verursachen?",
+    "answer": "Verlust an Lebensraum"
   },
   {
-    "question": "Welche Probleme kann eine intensive Freizeitnutzung an den Gewassern fur die Fischfauna erzeugen?",
-    "answer": "Verlust von Ruhezonen, ROckzugs- moglichkeiten und Laichplatzen",
-    "number": "238"
+    "id": 238,
+    "number": 238,
+    "topic": "gewaesser",
+    "question": "Welche Probleme kann eine intensive Freizeitnutzung an den Gewässern für die Fischfauna erzeugen?",
+    "answer": "Verlust von Ruhezonen, Rückzugsmöglichkeiten und Laichplätzen"
   },
   {
-    "question": "Welche FlieBgewasserregion zeichnet sich durch geringe FlieBgeschwindigkeit und hohe Wassertemperatur im Sommer aus?",
-    "answer": "Brachsenregion",
-    "number": "239"
+    "id": 239,
+    "number": 239,
+    "topic": "gewaesser",
+    "question": "Welche Fließgewässerregion zeichnet sich durch geringe Fließgeschwindigkeit und hohe Wassertemperatur im Sommer aus?",
+    "answer": "Brachsenregion"
   },
   {
-    "question": "Welche FlieBgewasserregion zeichnet sich durch hohe FlieBgeschwindigkeit und niedrige Wassertemperatur im Sommer aus?",
-    "answer": "Forellenregion",
-    "number": "240"
+    "id": 240,
+    "number": 240,
+    "topic": "gewaesser",
+    "question": "Welche Fließgewässerregion zeichnet sich durch hohe Fließgeschwindigkeit und niedrige Wassertemperatur im Sommer aus?",
+    "answer": "Forellenregion"
   },
   {
-    "question": "Kommt es in Weihern (flachen Gewassern) regelmaBig zu Temperaturschichtung des Wassers?",
-    "answer": "Nein, weil dos Wasser meist von Wind und Wellen durchmischt wird",
-    "number": "241"
+    "id": 241,
+    "number": 241,
+    "topic": "gewaesser",
+    "question": "Kommt es in Weihern (flachen Gewässern) regelmäßig zu Temperaturschichtung des Wassers?",
+    "answer": "Nein, weil das Wasser meist von Wind und Wellen durchmischt wird"
   },
   {
-    "question": "Was ist ein oligotrophes Gewasser?",
-    "answer": "Nahrstoffarmes Gewasser",
-    "number": "242"
+    "id": 242,
+    "number": 242,
+    "topic": "gewaesser",
+    "question": "Was ist ein oligotrophes Gewässer?",
+    "answer": "Nährstoffarmes Gewässer"
   },
   {
-    "question": "Was bedeutet eine rote Flussstrecke in der WassergOtekarte?",
-    "answer": "ObermaBig stark belastetes Wasser",
-    "number": "243"
+    "id": 243,
+    "number": 243,
+    "topic": "gewaesser",
+    "question": "Was bedeutet eine rote Flussstrecke in der Wassergütekarte?",
+    "answer": "Übermäßig stark belastetes Wasser"
   },
   {
-    "question": "Was bedeutet eine blaue Flussstrecke in der WassergOtekarte?",
-    "answer": "Unbelastetes Wasser",
-    "number": "244"
+    "id": 244,
+    "number": 244,
+    "topic": "gewaesser",
+    "question": "Was bedeutet eine blaue Flussstrecke in der Wassergütekarte?",
+    "answer": "Unbelastetes Wasser"
   },
   {
-    "question": "Was verstehen Sie unter lndikatororganismen im Gewasser?",
-    "answer": "Organismen (Zeigerarten), die eine eindeutige Zuordnung zu einer GOteklasse\nermoglichen",
-    "number": "245"
+    "id": 245,
+    "number": 245,
+    "topic": "gewaesser",
+    "question": "Was verstehen Sie unter Indikatororganismen im Gewässer?",
+    "answer": "Organismen (Zeigerarten), die eine eindeutige Zuordnung zu einer Güteklasse ermöglichen"
   },
   {
-    "question": "Wie kann die WassergOte verbessert werden?",
-    "answer": "Durch KlarmaBnahmen und Vermeidung von schadlichen Eintragen",
-    "number": "246"
+    "id": 246,
+    "number": 246,
+    "topic": "gewaesser",
+    "question": "Wie kann die Wassergüte verbessert werden?",
+    "answer": "Durch Klärmaßnahmen und Vermeidung von schädlichen Eintragen"
   },
   {
-    "question": "Welche WassergOte ist gegeben, wenn Sie in einem Gewasser Kocher-, Eintags - und Steinfliegenlarven finden?",
-    "answer": "Sehr gut oder gut",
-    "number": "247"
+    "id": 247,
+    "number": 247,
+    "topic": "gewaesser",
+    "question": "Welche Wassergüte ist gegeben, wenn Sie in einem Gewässer Kocher-, Eintags- und Steinfliegenlarven finden?",
+    "answer": "Sehr gut oder gut"
   },
   {
-    "question": "Felsen und Grobsteine sind dos vorherrschende Substrat welcher Region?",
-    "answer": "Forellenregion",
-    "number": "248"
+    "id": 248,
+    "number": 248,
+    "topic": "gewaesser",
+    "question": "Felsen und Grobsteine sind das vorherrschende Substrat welcher Region?",
+    "answer": "Forellenregion"
   },
   {
-    "question": "Was fordert die EU-Wasserrahmenrichtlinie fur die FlieBgewasser?",
-    "answer": "Einen guten okologischen Zustand",
-    "number": "249"
+    "id": 249,
+    "number": 249,
+    "topic": "gewaesser",
+    "question": "Was fordert die EU-Wasserrahmenrichtlinie für die Fließgewässer?",
+    "answer": "Einen guten ökologischen Zustand"
   },
   {
-    "question": "Wozu fuhrt Nahrstoffuberschuss im Gewasser?",
-    "answer": "Sauerstoffdefizit, AlgenblOte, Faulschlammbildung",
-    "number": "250"
+    "id": 250,
+    "number": 250,
+    "topic": "gewaesser",
+    "question": "Wozu führt Nährstoffüberschuss im Gewässer?",
+    "answer": "Sauerstoffdefizit, Algenblüte, Faulschlammbildung"
   },
   {
-    "question": "Nennen Sie Beispiele fur kOnstliche stehende Gewasser?",
-    "answer": "Baggerseen und Teiche",
-    "number": "251"
+    "id": 251,
+    "number": 251,
+    "topic": "gewaesser",
+    "question": "Nennen Sie Beispiele für künstliche stehende Gewässer?",
+    "answer": "Baggerseen und Teiche"
   },
   {
-    "question": "Auf welche Weise erfolgt der Sauerstoffeintrag in ein Gewasser?",
-    "answer": "Durch Wind und Wellenbewegung und durch die Fotosynthese der Wasserpflanzen",
-    "number": "253"
+    "id": 253,
+    "number": 253,
+    "topic": "gewaesser",
+    "question": "Auf welche Weise erfolgt der Sauerstoffeintrag in ein Gewässer?",
+    "answer": "Durch Wind und Wellenbewegung und durch die Fotosynthese der Wasserpflanzen"
   },
   {
-    "question": "Welche Bedeutung hat die Rohrichtzone (Binsen, Schilf, Rohrkolben etc.) fur die Fische?",
-    "answer": "Diese sind wertvolle Einstande und Laichzonen fur Fische",
-    "number": "254"
+    "id": 254,
+    "number": 254,
+    "topic": "gewaesser",
+    "question": "Welche Bedeutung hat die Rohrichtzone (Binsen, Schilf, Rohrkolben etc.) für die Fische?",
+    "answer": "Diese sind wertvolle Einstände und Laichzonen für Fische"
   },
   {
-    "question": "In welchem okologischen Zustand befinden sich die FlieBgewasser in NO?",
-    "answer": "Bis auf wenige Flussabschnitte sind die FIOsse strukturell beeintrachtigt bzw. stark\nbeeintrachtigt.",
-    "number": "255"
+    "id": 255,
+    "number": 255,
+    "topic": "gewaesser",
+    "question": "In welchem ökologischen Zustand befinden sich die Fließgewässer in NÖ?",
+    "answer": "Bis auf wenige Flussabschnitte sind die Flüsse strukturell beeinträchtigt bzw. stark beeinträchtigt."
   },
   {
-    "question": "Was ist die haufigste Ursache von Fischsterben?",
-    "answer": "Sauerstoffmangel",
-    "number": "256"
+    "id": 256,
+    "number": 256,
+    "topic": "gewaesser",
+    "question": "Was ist die häufigste Ursache von Fischsterben?",
+    "answer": "Sauerstoffmangel"
   },
   {
-    "question": "Welche MaBnahmen setzen Sie bei Fischsterben?",
-    "answer": "Fischereiaufseher, Fischereiausubungs- berechtigten bzw. Polizei verstandigen",
-    "number": "257"
+    "id": 257,
+    "number": 257,
+    "topic": "gewaesser",
+    "question": "Welche Maßnahmen setzen Sie bei Fischsterben?",
+    "answer": "Fischereiaufseher, Fischereiausübungsberechtigten bzw. Polizei verständigen"
   },
   {
-    "question": "Welche lnsektenlarven mussen bei GOteklasse 1 im Gewasser vorkommen?",
-    "answer": "Kocher-, Eintags-, und Steinfliegenlarven",
-    "number": "258"
+    "id": 258,
+    "number": 258,
+    "topic": "gewaesser",
+    "question": "Welche Insektenlarven müssen bei Güteklasse 1 im Gewässer vorkommen?",
+    "answer": "Kocher-, Eintags-, und Steinfliegenlarven"
   },
   {
-    "question": "Welche Bedeutung haben Wasserpflanzen fur Fische?",
-    "answer": "Sie dienen als Laichhabitat, sowie als Einstand und Lebensraum.",
-    "number": "259"
+    "id": 259,
+    "number": 259,
+    "topic": "gewaesser",
+    "question": "Welche Bedeutung haben Wasserpflanzen für Fische?",
+    "answer": "Sie dienen als Laichhabitat, sowie als Einstand und Lebensraum."
   },
   {
+    "id": 260,
+    "number": 260,
+    "topic": "gewaesser",
     "question": "Wo leben die Larven von Eintags- und Steinfliegen?",
-    "answer": "Auf und in der Gewassersohle",
-    "number": "260"
+    "answer": "Auf und in der Gewässersohle"
   },
   {
+    "id": 261,
+    "number": 261,
+    "topic": "gewaesser",
     "question": "Was tun Fische bei akutem Sauerstoffmangel?",
-    "answer": "Schnappen nach Luft an der Wasseroberflache",
-    "number": "261"
+    "answer": "Schnappen nach Luft an der Wasseroberfläche"
   },
   {
+    "id": 262,
+    "number": 262,
+    "topic": "gewaesser",
     "question": "Woran erkennt man an Sauerstoffmangel verendete Fische?",
-    "answer": "An den auffallend weit abstehenden Kiemendeckeln",
-    "number": "262"
+    "answer": "An den auffallend weit abstehenden Kiemendeckeln"
   },
   {
-    "question": "Welche Gewasserart bevorzugt der Zander?",
-    "answer": "Er bevorzugt warme Gewasser mit hartem Grund und getrubtem Wasser",
-    "number": "263"
+    "id": 263,
+    "number": 263,
+    "topic": "gewaesser",
+    "question": "Welche Gewässerart bevorzugt der Zander?",
+    "answer": "Er bevorzugt warme Gewässer mit hartem Grund und getrübtem Wasser"
   },
   {
+    "id": 264,
+    "number": 264,
+    "topic": "gewaesser",
     "question": "Wodurch zeichnet sich der bevorzugte Lebensraum der Bachforelle aus?",
-    "answer": "Sauerstoffreiche, sommerkuhle Bache und FIOsse mit grobem Substrat",
-    "number": "264"
+    "answer": "Sauerstoffreiche, sommerkühle Bäche und Flüsse mit grobem Substrat"
   },
   {
-    "question": "Welche Gewasser sind fur Maranen (Renken, Felchen) typisch?",
-    "answer": "Klare, tiefe und kuhle Seen",
-    "number": "265"
+    "id": 265,
+    "number": 265,
+    "topic": "gewaesser",
+    "question": "Welche Gewässer sind für Maranen (Renken, Felchen) typisch?",
+    "answer": "Klare, tiefe und kühle Seen"
   },
   {
+    "id": 266,
+    "number": 266,
+    "topic": "gewaesser",
     "question": "Welche Fischregion folgt flussab der Forellenregion?",
-    "answer": "Aschenregion",
-    "number": "266"
+    "answer": "Aschenregion"
   },
   {
-    "question": "In welcher Fischregion ist die Koppe anzutreffen?",
-    "answer": "Forellenregion",
-    "number": "266"
+    "id": 267,
+    "number": 267,
+    "topic": "gewaesser",
+    "question": "Wie ist die Beschaffenheit des Gewässergrundes in der Brachsenregion?",
+    "answer": "Es gibt Schlammablagerungen"
   },
   {
-    "question": "Wie ist die Beschaffenheit des Gewassergrundes in der Brachsenregion?",
-    "answer": "Es gibt Schlammablagerungen",
-    "number": "267"
+    "id": 268,
+    "number": 268,
+    "topic": "gewaesser",
+    "question": "Welche Chemikalie ist tödlich für Fische?",
+    "answer": "Ammoniak"
   },
   {
-    "question": "Welche Chemikalie ist todlich fur Fische?",
-    "answer": "Ammoniak",
-    "number": "268"
+    "id": 269,
+    "number": 269,
+    "topic": "gewaesser",
+    "question": "Können übermäßiger Besatz und Überdüngung eine Gefahr für Fische bedeuten?",
+    "answer": "Ja, dies kann zu überhöhten Stickstoffwerten und damit Algenbildung und auch Sauerstoffmangel führen"
   },
   {
-    "question": "Konnen ObermaBiger Besatz und Oberdungung eine Gefahr fur Fische\nbedeuten?",
-    "answer": "Jo, dies kann zu Oberhohten Stickstoffwerten und damit Algenbildung und ouch\nSauerstoffmangel fuhren",
-    "number": "269"
+    "id": 270,
+    "number": 270,
+    "topic": "gewaesser",
+    "question": "Was wirkt sich positiv auf das Pflanzenwachstum im Gewässer aus?",
+    "answer": "Licht"
   },
   {
-    "question": "Was wirkt sich positiv auf dos Pflanzenwachstum im Gewasser aus?",
-    "answer": "Licht",
-    "number": "270"
+    "id": 271,
+    "number": 271,
+    "topic": "gewaesser",
+    "question": "Was können Sie anhand einer Gewässergütekarte erkennen?",
+    "answer": "Grad der organischen Belastung des Fließgewässers"
   },
   {
-    "question": "Was konnen Sie anhand einer Gewassergutekarte erkennen?",
-    "answer": "Grad der organischen Belastung des FlieBgewassers",
-    "number": "271"
-  },
-  {
+    "id": 272,
+    "number": 272,
+    "topic": "geraete",
     "question": "Was ist eine Stipprute?",
-    "answer": "Rute ohne Laufringe mit nur einem Spitzenring",
-    "number": "272"
+    "answer": "Rute ohne Laufringe mit nur einem Spitzenring"
   },
   {
+    "id": 273,
+    "number": 273,
+    "topic": "geraete",
     "question": "Was ist eine Spinnrute?",
-    "answer": "Rute fur den Raubfischfang",
-    "number": "273"
+    "answer": "Rute für den Raubfischfang"
   },
   {
+    "id": 274,
+    "number": 274,
+    "topic": "geraete",
     "question": "Was verstehen Sie unter Wurfgewicht?",
-    "answer": "Eigengewicht des Koders inkl. Montage",
-    "number": "274"
+    "answer": "Eigengewicht des Köders inkl. Montage"
   },
   {
+    "id": 275,
+    "number": 275,
+    "topic": "geraete",
     "question": "Welche Rollen werden beim Fischfang verwendet?",
-    "answer": "Stationarrollen, Fliegenrollen, Multirollen, Kapselrollen",
-    "number": "275"
+    "answer": "Stationärrollen, Fliegenrollen, Multirollen, Kapselrollen"
   },
   {
-    "question": "Wofur dient die Rolle?",
-    "answer": "Um Schnur aufzunehmen und freizugeben und den Fisch beim Einholen (Drillen) zu bremsen",
-    "number": "276"
+    "id": 276,
+    "number": 276,
+    "topic": "geraete",
+    "question": "Wofür dient die Rolle?",
+    "answer": "Um Schnur aufzunehmen und freizugeben und den Fisch beim Einholen (Drillen) zu bremsen"
   },
   {
-    "question": "Wonach hat die Auswahl der Schnurstarke zu erfolgen?",
-    "answer": "GenOgend reiBfest, um gehakte Fische sicher zu landen",
-    "number": "277"
+    "id": 277,
+    "number": 277,
+    "topic": "geraete",
+    "question": "Wonach hat die Auswahl der Schnürstärke zu erfolgen?",
+    "answer": "Genügend reißfest, um gehakte Fische sicher zu landen"
   },
   {
+    "id": 278,
+    "number": 278,
+    "topic": "geraete",
     "question": "Was ist ein Schonhaken?",
-    "answer": "Angelhaken ohne Widerhaken",
-    "number": "278"
+    "answer": "Angelhaken ohne Widerhaken"
   },
   {
+    "id": 279,
+    "number": 279,
+    "topic": "geraete",
     "question": "Wie kann der Widerhaken entfernt werden?",
-    "answer": "Durch AndrOcken oder Abfeilen",
-    "number": "279"
+    "answer": "Durch Andrücken oder Abfeilen"
   },
   {
-    "question": "Wonach richtet sich die Auswahl der HakengroBe?",
-    "answer": "Die HakengroBe wird dem Zielfisch angepasst",
-    "number": "280"
+    "id": 280,
+    "number": 280,
+    "topic": "geraete",
+    "question": "Wonach richtet sich die Auswahl der Hakengröße?",
+    "answer": "Die Hakengröße wird dem Zielfisch angepasst"
   },
   {
-    "question": "Welcher Haken ist groBer? GroBe 1 oder GroBe 1/0?",
-    "answer": "GroBe 1 /0",
-    "number": "281"
+    "id": 281,
+    "number": 281,
+    "topic": "geraete",
+    "question": "Welcher Haken ist großer? Große 1 oder Große 1/0?",
+    "answer": "Große 1 /0"
   },
   {
+    "id": 282,
+    "number": 282,
+    "topic": "geraete",
     "question": "Welche Angelhaken kennen Sie?",
-    "answer": "Einfach-, Mehrfach-, Ohr- und Plattchenhaken",
-    "number": "282"
+    "answer": "Einfach-, Mehrfach-, Ohr- und Plättchenhaken"
   },
   {
-    "question": "Wie fOhren Sie den Spinnkoder richtig?",
-    "answer": "So, doss im Wasser ein Beutetier vorgetauscht\nwird",
-    "number": "283"
+    "id": 283,
+    "number": 283,
+    "topic": "geraete",
+    "question": "Wie führen Sie den Spinnköder richtig?",
+    "answer": "So, dass im Wasser ein Beutetier vorgetäuscht wird"
   },
   {
-    "question": "Welche Koderarten gibt es?",
-    "answer": "Tierische, pflanzliche und kOnstliche",
-    "number": "284"
+    "id": 284,
+    "number": 284,
+    "topic": "geraete",
+    "question": "Welche Köderarten gibt es?",
+    "answer": "Tierische, pflanzliche und künstliche"
   },
   {
-    "question": "In welche Hauptgruppen werden die kOnstlichen Fliegen eingeteilt?",
-    "answer": "Trockenfliegen, Nassfliegen, Nymphen und Streamer",
-    "number": "285"
+    "id": 285,
+    "number": 285,
+    "topic": "geraete",
+    "question": "In welche Hauptgruppen werden die künstlichen Fliegen eingeteilt?",
+    "answer": "Trockenfliegen, Nassfliegen, Nymphen und Streamer"
   },
   {
-    "question": "Welche Gerate sind beim Angeln notwendig?",
-    "answer": "Angelgerat, Hakenloser oder Losezange, Unterfanger, MaBband, Fischtoter",
-    "number": "286"
+    "id": 286,
+    "number": 286,
+    "topic": "geraete",
+    "question": "Welche Geräte sind beim Angeln notwendig?",
+    "answer": "Angelgerät, Hakenlöser oder Lösezange, Unterfänger, Maßband, Fischtöter"
   },
   {
-    "question": "Was sind natOrliche Koder?",
-    "answer": "Nicht geschOtzte wirbellose Tiere, FrOchte (z.B. Kirsche) und andere Lebensmittel (z.B. Brot)",
-    "number": "287"
+    "id": 287,
+    "number": 287,
+    "topic": "geraete",
+    "question": "Was sind natürliche Köder?",
+    "answer": "Nicht geschützte wirbellose Tiere, Früchte (z.B. Kirsche) und andere Lebensmittel (z.B. Brot)"
   },
   {
-    "question": "Mit welchem Koder werden Karpfen gerne beangelt?",
-    "answer": "Mit Mais, gekochten Kartoffeln und WOrmern",
-    "number": "288"
+    "id": 288,
+    "number": 288,
+    "topic": "geraete",
+    "question": "Mit welchem Köder werden Karpfen gerne beangelt?",
+    "answer": "Mit Mais, gekochten Kartoffeln und Würmern"
   },
   {
-    "question": "Welches Gerat ist fur die Landung eines kapitalen Fisches zweckmaBig?",
-    "answer": "Ein entsprechend groBer Kescher",
-    "number": "289"
+    "id": 289,
+    "number": 289,
+    "topic": "geraete",
+    "question": "Welches Gerät ist für die Landung eines kapitalen Fisches zweckmäßig?",
+    "answer": "Ein entsprechend großer Kescher"
   },
   {
+    "id": 290,
+    "number": 290,
+    "topic": "geraete",
     "question": "Welche Arten der Daubelfischerei gibt es?",
-    "answer": "Hand- und Krandaubel",
-    "number": "290"
+    "answer": "Hand- und Krandaubel"
   },
   {
+    "id": 291,
+    "number": 291,
+    "topic": "geraete",
     "question": "Was ist eine Daubel?",
-    "answer": "Fischereigerat mit quadratischem Netz",
-    "number": "291"
+    "answer": "Fischereigerät mit quadratischem Netz"
   },
   {
-    "question": "Welche Spinnkoder finden Verwendung zum Fang von Raubfischen?",
-    "answer": "Blinker, Spinner, Wobbler",
-    "number": "292"
+    "id": 292,
+    "number": 292,
+    "topic": "geraete",
+    "question": "Welche Spinnköder finden Verwendung zum Fang von Raubfischen?",
+    "answer": "Blinker, Spinner, Wobbler"
   },
   {
+    "id": 293,
+    "number": 293,
+    "topic": "geraete",
     "question": "Was ist bei der Verwendung von Kohlefaserruten zu beachten?",
-    "answer": "Die Rute ist von elektrischen Leitungen fernzuhalten und bei Gewittern ist dos Angeln einzustellen",
-    "number": "293"
+    "answer": "Die Rute ist von elektrischen Leitungen fernzuhalten und bei Gewittern ist das Angeln einzustellen"
   },
   {
-    "question": "Wie schutzt man seine Augen vor Verletzungen durch den Angelhaken?",
-    "answer": "Brille",
-    "number": "295"
+    "id": 295,
+    "number": 295,
+    "topic": "geraete",
+    "question": "Wie schützt man seine Augen vor Verletzungen durch den Angelhaken?",
+    "answer": "Brille"
   },
   {
-    "question": "Fur welche Art der Fischerei eignen sich keine Multi, Kapsel- und Stationarrollen?",
-    "answer": "Fliegenfischen",
-    "number": "296"
+    "id": 296,
+    "number": 296,
+    "topic": "geraete",
+    "question": "Für welche Art der Fischerei eignen sich keine Multi, Kapsel- und Stationärrollen?",
+    "answer": "Fliegenfischen"
   },
   {
-    "question": "Welches ist der wichtigste Geratetest vor dem Beginn des Angelns?",
-    "answer": "Die Festigkeit der gesamten Montage wird durch eine Zugprobe uberpruft",
-    "number": "297"
+    "id": 297,
+    "number": 297,
+    "topic": "geraete",
+    "question": "Welches ist der wichtigste Gerätetest vor dem Beginn des Angelns?",
+    "answer": "Die Festigkeit der gesamten Montage wird durch eine Zugprobe überprüft"
   },
   {
-    "question": "Welche Arten von Angelschnuren gibt es?",
-    "answer": "Monofile und geflochtene Schnure",
-    "number": "298"
+    "id": 298,
+    "number": 298,
+    "topic": "geraete",
+    "question": "Welche Arten von Angelschnüren gibt es?",
+    "answer": "Monofile und geflochtene Schnüre"
   },
   {
-    "question": "Warum soil nach einem Biss nicht zu lange mit dem Anschlag gewartet werden?",
-    "answer": "Damit der Fisch den Kader nicht zu tief schluckt und der Haken schonend gelost werden kann",
-    "number": "299"
+    "id": 299,
+    "number": 299,
+    "topic": "geraete",
+    "question": "Warum soll nach einem Biss nicht zu lange mit dem Anschlag gewartet werden?",
+    "answer": "Damit der Fisch den Köder nicht zu tief schluckt und der Haken schonend gelöst werden kann"
   },
   {
+    "id": 300,
+    "number": 300,
+    "topic": "geraete",
     "question": "Wie verhalte ich mich beim Zugang und beim Aufenthalt am Wasser?",
-    "answer": "Leises Auftreten und ruhiges Verhalten",
-    "number": "300"
+    "answer": "Leises Auftreten und ruhiges Verhalten"
   },
   {
+    "id": 301,
+    "number": 301,
+    "topic": "geraete",
     "question": "Was ist beim Auslegen einer Grundangel zu beachten?",
-    "answer": "Angelgerate sind stets personlich zu beaufsichtigen",
-    "number": "301"
+    "answer": "Angelgeräte sind stets persönlich zu beaufsichtigen"
   },
   {
+    "id": 302,
+    "number": 302,
+    "topic": "geraete",
     "question": "Worauf ist nach dem Angeln zu achten?",
-    "answer": "Jeglichen Abfall wie Schnurreste, Dosen, kunstliche Kader entfernen",
-    "number": "302"
+    "answer": "Jeglichen Abfall wie Schnürreste, Dosen, künstliche Köder entfernen"
   },
   {
+    "id": 303,
+    "number": 303,
+    "topic": "geraete",
     "question": "Welchen spezifischen Gefahren ist ein Angler ausgesetzt?",
-    "answer": "Blitzschlag, Stromunfalle, Verletzungen durch Angelhaken sowie Ertrinken",
-    "number": "303"
+    "answer": "Blitzschlag, Stromunfälle, Verletzungen durch Angelhaken sowie Ertrinken"
   },
   {
+    "id": 304,
+    "number": 304,
+    "topic": "geraete",
     "question": "Wozu verwendet man ein Spaltblei?",
-    "answer": "Um die senkrechte Stellung des Schwimmers/ Pose an der Wasseroberflache sicherzustellen",
-    "number": "304"
+    "answer": "Um die senkrechte Stellung des Schwimmers/ Pose an der Wasseroberfläche sicherzustellen"
   },
   {
+    "id": 305,
+    "number": 305,
+    "topic": "geraete",
     "question": "Was ist eine Pose?",
-    "answer": "Ein Auftriebskorper, welcher den Kader auf einer bestimmten Hohe unter der Wasser- oberflache halt und einen Anbiss anzeigt",
-    "number": "305"
+    "answer": "Ein Auftriebskörper, welcher den Köder auf einer bestimmten Hohe unter der Wasseroberfläche hält und einen Anbiss anzeigt"
   },
   {
-    "question": "Was wird bei der Fischerei als Loffel bezeichnet?",
-    "answer": "Ein Raubfischkoder",
-    "number": "306"
+    "id": 306,
+    "number": 306,
+    "topic": "geraete",
+    "question": "Was wird bei der Fischerei als Löffel bezeichnet?",
+    "answer": "Ein Raubfischköder"
   },
   {
+    "id": 307,
+    "number": 307,
+    "topic": "geraete",
     "question": "Was sind ,,Streamer\"?",
-    "answer": "Es sind groBere Kunstfliegen",
-    "number": "307"
+    "answer": "Es sind größere Kunstfliegen"
   },
   {
+    "id": 308,
+    "number": 308,
+    "topic": "geraete",
     "question": "Was ist ein ,,Wobbler\"?",
-    "answer": "Raubfischkoder",
-    "number": "308"
+    "answer": "Raubfischköder"
   },
   {
-    "question": "Fur welche Fangmethode wird ein Schwimmer/Pose verwendet?",
-    "answer": "Stippfischen",
-    "number": "309"
+    "id": 309,
+    "number": 309,
+    "topic": "geraete",
+    "question": "Für welche Fangmethode wird ein Schwimmer/Pose verwendet?",
+    "answer": "Stippfischen"
   },
   {
+    "id": 310,
+    "number": 310,
+    "topic": "geraete",
     "question": "Wie verwendet man eine Schleppangelrute?",
-    "answer": "An einer Schleppangelrute wird ein Kunst- koder ins Wasser gelassen, um diesen bei langsamer Bootsfahrt durch dos Wasser zu\nschleppen",
-    "number": "310"
+    "answer": "An einer Schleppangelrute wird ein Kunstköder ins Wasser gelassen, um diesen bei langsamer Bootsfahrt durch das Wasser zu schleppen"
   },
   {
-    "question": "Welcher Kunstkoder hat eine Tauchschaufel?",
-    "answer": "Wobbler",
-    "number": "311"
+    "id": 311,
+    "number": 311,
+    "topic": "geraete",
+    "question": "Welcher Kunstköder hat eine Tauchschaufel?",
+    "answer": "Wobbler"
   },
   {
+    "id": 312,
+    "number": 312,
+    "topic": "geraete",
     "question": "Wozu dient der Blutknoten?",
-    "answer": "Zurn Verbinden von zwei Schnuren",
-    "number": "312"
+    "answer": "Zum Verbinden von zwei Schnüren"
   },
   {
-    "question": "Wie lost man einen Haken vom Maul eines Zanders?",
-    "answer": "Der Fisch wird mit der Hand festgehalten und\nmit einer schlanken Zange wird der Haken vorsichtig nach hinten gedruckt",
-    "number": "313"
+    "id": 313,
+    "number": 313,
+    "topic": "geraete",
+    "question": "Wie löst man einen Haken vom Maul eines Zanders?",
+    "answer": "Der Fisch wird mit der Hand festgehalten und mit einer schlanken Zange wird der Haken vorsichtig nach hinten gedrückt"
   },
   {
-    "question": "Bei welchem Rollentyp ist ein SchnurfangbOgel zu finden?",
-    "answer": "Bei der Stationarrolle",
-    "number": "315"
+    "id": 315,
+    "number": 315,
+    "topic": "geraete",
+    "question": "Bei welchem Rollentyp ist ein Schnürfangbügel zu finden?",
+    "answer": "Bei der Stationärrolle"
   },
   {
-    "question": "Wozu verwendet man TrockenschnOre?",
-    "answer": "Zurn Fliegenfischen",
-    "number": "316"
+    "id": 316,
+    "number": 316,
+    "topic": "geraete",
+    "question": "Wozu verwendet man Trockenschnüre?",
+    "answer": "Zum Fliegenfischen"
   },
   {
-    "question": "Aus welchen Materialien werden Trocken- fliegen zum Fliegenfischen gebunden?",
-    "answer": "Aus SchnOren und Federn",
-    "number": "317"
+    "id": 317,
+    "number": 317,
+    "topic": "geraete",
+    "question": "Aus welchen Materialien werden Trockenfliegen zum Fliegenfischen gebunden?",
+    "answer": "Aus Schnüren und Federn"
   },
   {
-    "question": "Welches Werkzeug sollten Sie immer mit sich fOhren, wenn Sie mit der Angelrute fischen?",
-    "answer": "Zange",
-    "number": "318"
+    "id": 318,
+    "number": 318,
+    "topic": "geraete",
+    "question": "Welches Werkzeug sollten Sie immer mit sich führen, wenn Sie mit der Angelrute fischen?",
+    "answer": "Zange"
   },
   {
+    "id": 319,
+    "number": 319,
+    "topic": "geraete",
     "question": "Welche Mindestmaschenweite muss ein Daubelnetz aufweisen?",
-    "answer": "4 cm im Quadrat",
-    "number": "319"
+    "answer": "4 cm im Quadrat"
   },
   {
+    "id": 320,
+    "number": 320,
+    "topic": "geraete",
     "question": "Wozu verwendet man die Hegene?",
-    "answer": "Zurn Renkenfang",
-    "number": "320"
+    "answer": "Zum Renkenfang"
   },
   {
+    "id": 321,
+    "number": 321,
+    "topic": "geraete",
     "question": "Worauf ist wahrend des Zusammenstellens jeder Angelmontage zu achten?",
-    "answer": "Auf aufgeraute Schnurstellen",
-    "number": "321"
+    "answer": "Auf aufgeraute Schnürstellen"
   },
   {
-    "question": "Aus welchem Material werden ,,gesplieBte\" Ruten gebaut?",
-    "answer": "Bambus",
-    "number": "322"
+    "id": 322,
+    "number": 322,
+    "topic": "geraete",
+    "question": "Aus welchem Material werden ,,gespließte\" Ruten gebaut?",
+    "answer": "Bambus"
   },
   {
+    "id": 323,
+    "number": 323,
+    "topic": "geraete",
     "question": "Wie sollten Sie einen entnommenen Fisch versorgen?",
-    "answer": "Ausnehmen und anschlieBend kOhl lagern",
-    "number": "323"
+    "answer": "Ausnehmen und anschließend kühl lagern"
   },
   {
-    "question": "Warum muss man entnommene Fische kOhl lagern?",
-    "answer": "Weil ein entnommener Fisch rohes Fleisch ist und ungekOhlt schnell verdirbt",
-    "number": "324"
+    "id": 324,
+    "number": 324,
+    "topic": "geraete",
+    "question": "Warum muss man entnommene Fische kühl lagern?",
+    "answer": "Weil ein entnommener Fisch rohes Fleisch ist und ungekühlt schnell verdirbt"
   },
   {
+    "id": 325,
+    "number": 325,
+    "topic": "geraete",
     "question": "Wie wird ein Karpfen gelandet?",
-    "answer": "Mit dem Kescher",
-    "number": "325"
+    "answer": "Mit dem Kescher"
   },
   {
-    "question": "Ein Schwimmer/Pose mit hoher Tragkraft wird fur welchen Zielfisch verwendet?",
-    "answer": "Weis",
-    "number": "326"
+    "id": 326,
+    "number": 326,
+    "topic": "geraete",
+    "question": "Ein Schwimmer/Pose mit hoher Tragkraft wird für welchen Zielfisch verwendet?",
+    "answer": "Wels"
   },
   {
-    "question": "1st der Drillingshaken verboten?",
-    "answer": "Es ist abhangig von der Fischereiordnung des FischereiausObungsberechtigten",
-    "number": "327"
+    "id": 327,
+    "number": 327,
+    "topic": "geraete",
+    "question": "Ist der Drillingshaken verboten?",
+    "answer": "Es ist abhängig von der Fischereiordnung des Fischereiausübungsberechtigten"
   },
   {
-    "question": "Was erhoht die Schwimmfahigkeit von Trockenfliegen?",
-    "answer": "Fett",
-    "number": "328"
+    "id": 328,
+    "number": 328,
+    "topic": "geraete",
+    "question": "Was erhöht die Schwimmfähigkeit von Trockenfliegen?",
+    "answer": "Fett"
   },
   {
-    "question": "Mit welchem Fanggerat werden Salmonidengewasser hauptsachlich\nbefischt?",
-    "answer": "Mit der Fliegenrute",
-    "number": "329"
+    "id": 329,
+    "number": 329,
+    "topic": "geraete",
+    "question": "Mit welchem Fanggerät werden Salmonidengewässer hauptsächlich befischt?",
+    "answer": "Mit der Fliegenrute"
   },
   {
+    "id": 330,
+    "number": 330,
+    "topic": "geraete",
     "question": "Was bedeutet \"Drillen\"?",
-    "answer": "Das zOgige Einholen eines gehakten Fisches",
-    "number": "330"
+    "answer": "Das zügige Einholen eines gehakten Fisches"
   },
   {
-    "question": "Welche HakengroBe ist zum Fischen auf Aschen besser geeignet?",
-    "answer": "16",
-    "number": "331"
+    "id": 331,
+    "number": 331,
+    "topic": "geraete",
+    "question": "Welche Hakengröße ist zum Fischen auf Aschen besser geeignet?",
+    "answer": "16"
   },
   {
-    "question": "Welche Schnurstarke einer monofilen Schnur wahlen Sie zum Angelfischen auf Weise?",
-    "answer": "0,40 -0,60 mm",
-    "number": "332"
+    "id": 332,
+    "number": 332,
+    "topic": "geraete",
+    "question": "Welche Schnürstärke einer monofilen Schnur wählen Sie zum Angelfischen auf Welse?",
+    "answer": "0,40–0,60 mm"
   },
   {
-    "question": "Mit welchem Fanggerat werden Flusskrebse gefangen?",
-    "answer": "Mit dem Krebsteller",
-    "number": "333"
+    "id": 333,
+    "number": 333,
+    "topic": "geraete",
+    "question": "Mit welchem Fanggerät werden Flusskrebse gefangen?",
+    "answer": "Mit dem Krebsteller"
   },
   {
-    "question": "Wie fOhrt man Wobbler erfolgreich durch dos Wasser?",
-    "answer": "Mit die Geschwindigkeit wechselnden, unregelmaBigen Bewegungen",
-    "number": "334"
+    "id": 334,
+    "number": 334,
+    "topic": "geraete",
+    "question": "Wie führt man Wobbler erfolgreich durch das Wasser?",
+    "answer": "Mit die Geschwindigkeit wechselnden, unregelmäßigen Bewegungen"
   },
   {
+    "id": 335,
+    "number": 335,
+    "topic": "geraete",
     "question": "Wie ist ein Angelhaken aufgebaut?",
-    "answer": "Kopf (0hr), Schenkel, Bogen, Spitze",
-    "number": "335"
+    "answer": "Kopf (Öhr), Schenkel, Bogen, Spitze"
   },
   {
-    "question": "Was müssen Sie vor Verwendung einnes köderfishes zum Raubfischangeln beachten?",
-    "answer": "Das der fisch tot ist",
-    "number": "336"
+    "id": 336,
+    "number": 336,
+    "topic": "geraete",
+    "question": "Was müssen Sie vor Verwendung eines Köderfisches zum Raubfischangeln beachten?",
+    "answer": "Dass der Fisch tot ist"
   },
   {
+    "id": 337,
+    "number": 337,
+    "topic": "geraete",
     "question": "Was wird traditionell zum Locken von Welsen verwendet?",
-    "answer": "Ein Wallerholz",
-    "number": "337"
+    "answer": "Ein Wallerholz"
   },
   {
+    "id": 338,
+    "number": 338,
+    "topic": "geraete",
     "question": "Welchen Gefahren ist man beim Hechtangeln bei unachtsamem Umgang mit dem Tier ausgesetzt?",
-    "answer": "Man dart einen entnommenen Hecht nicht and den kiemen aufheben, da er scharfe Reusendornen besitzt",
-    "number": "338"
+    "answer": "Man darf einen entnommenen Hecht nicht an den Kiemen aufheben, da er scharfe Reusendornen besitzt"
+  },
+  {
+    "id": 339,
+    "number": 339,
+    "topic": "geraete",
+    "question": "In welcher Fischregion ist die Koppe anzutreffen?",
+    "answer": "Forellenregion"
   }
 ]
