@@ -50,26 +50,33 @@
               bis
               <input type="number" min="1" inputmode="numeric" [value]="to() ?? ''" (input)="setNumber('to', $any($event.target).value)" placeholder="338" />
             </label>
-            @if (mode() === 'exam') {
+            @if (mode() === 'smart' || mode() === 'exam') {
               <label class="field">
                 Anzahl Fragen
-                <input type="number" min="1" inputmode="numeric" [value]="examSize()" (input)="setExamSize($any($event.target).value)" />
+                <input type="number" min="1" inputmode="numeric" [value]="size()" (input)="setSize($any($event.target).value)" />
               </label>
             }
           </div>
+
+          <label class="toggle">
+            <input type="checkbox" [checked]="typing()" (change)="setTyping($any($event.target).checked)" />
+            Antwort vor dem Aufdecken eintippen <small>(zeigt, welche Stichwörter du getroffen hast)</small>
+          </label>
 
           <div class="row go">
             <button class="btn primary" type="button" [disabled]="poolSize() === 0" (click)="start()">
               Start · {{ poolSize() }} {{ poolSize() === 1 ? 'Frage' : 'Fragen' }}
             </button>
             @if (poolSize() === 0 && mode() === 'weak') {
-              <span class="hint">Noch keine falsch beantworteten Fragen – starte zuerst im Modus „Lernen“.</span>
+              <span class="hint">Noch keine falsch beantworteten Fragen – starte zuerst mit „Heute lernen“.</span>
+            } @else if (poolSize() === 0 && mode() === 'smart') {
+              <span class="hint">Für diese Auswahl ist heute nichts fällig. Wähle „Alle Fragen“, um trotzdem zu üben.</span>
             }
           </div>
         </section>
 
         <section class="card">
-          <h2>Dein Fortschritt <small>{{ totalKnown() }} / {{ all().length }} sicher</small></h2>
+          <h2>Dein Fortschritt <small>{{ totalKnown() }} / {{ all().length }} sicher · {{ dueCount() }} fällig</small></h2>
           @for (t of topicStats(); track t.key) {
             <div class="stat">
               <span>{{ t.label }}</span>
@@ -93,14 +100,44 @@
             @if (revealed()) {
               <div class="a" aria-live="polite">
                 <span class="label">Antwort</span>
-                <p>{{ q.answer }}</p>
+                <p>
+                  @if (match(); as m) {
+                    @for (part of m.parts; track $index) {
+                      <span [class.hit]="part.hit" [class.miss]="part.keyword && !part.hit">{{ part.text }}</span>
+                    }
+                  } @else {
+                    {{ q.answer }}
+                  }
+                </p>
               </div>
+              @if (match(); as m) {
+                <p class="mine">
+                  Du: „{{ typed() }}“
+                  @if (m.total > 0) {
+                    <strong>· {{ m.hits }} von {{ m.total }} Stichwörtern</strong>
+                  }
+                </p>
+              }
               <div class="row verdict">
                 <button class="btn bad" type="button" (click)="answer('w')">✗ Falsch <kbd>←</kbd></button>
                 <button class="btn good" type="button" (click)="answer('c')">✓ Richtig <kbd>→</kbd></button>
               </div>
             } @else {
-              <button class="btn primary wide" type="button" (click)="reveal()">Antwort zeigen <kbd>Leertaste</kbd></button>
+              @if (typing()) {
+                <input
+                  #typedEl
+                  class="typed"
+                  type="text"
+                  autocomplete="off"
+                  placeholder="Deine Antwort …"
+                  aria-label="Deine Antwort"
+                  [value]="typed()"
+                  (input)="typed.set($any($event.target).value)"
+                />
+              }
+              <button class="btn primary wide" type="button" (click)="reveal()">
+                Antwort zeigen <kbd>{{ typing() ? 'Enter' : 'Leertaste' }}</kbd>
+              </button>
             }
           </section>
         }

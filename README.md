@@ -4,7 +4,9 @@ Lernkarten für die Fischerprüfung in Niederösterreich (326 Fragen, Angular 20
 
 ## Funktionen
 
-- **Lernen**, **Fehler wiederholen** (nur zuletzt falsch beantwortete Fragen) und **Probeprüfung** (zufällige Auswahl)
+- **Heute lernen**: Wiederholung nach Leitner-System (Box 0–4 → nach 0/1/3/7/21 Tagen wieder fällig), danach neue Fragen
+- **Alle Fragen**, **Fehler wiederholen** (nur zuletzt falsch beantwortete Fragen) und **Zufallstest** (selbst bewertet, keine echte Prüfungssimulation)
+- Optional: Antwort vor dem Aufdecken eintippen – die Stichwörter der richtigen Antwort werden grün (getroffen) bzw. rot (fehlend) markiert; bewertet wird trotzdem selbst
 - Filter nach Thema (Recht, Fischbiologie, Fischarten, Gewässer, Gerätekunde) und Fragennummern
 - Fortschritt pro Thema, gespeichert im Browser (`localStorage`)
 - Tastatur: `Leertaste` Antwort zeigen, `←` falsch, `→` richtig

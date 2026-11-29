@@ -1,8 +1,10 @@
-import { ChangeDetectionStrategy, Component, HostListener, computed, inject, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, ElementRef, HostListener, computed, effect, inject, signal, viewChild } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { QuestionService } from './question.service';
 import { ProgressService } from './progress.service';
-import { Mode, Question, TOPICS, Topic, Verdict, buildDeck, filterPool, percent, topicLabel } from './quiz.logic';
+import {
+  MASTERED_BOX, Mode, Question, TOPICS, Topic, Verdict, buildDeck, filterPool, isDue, matchAnswer, percent, smartCandidates, topicLabel,
+} from './quiz.logic';
 
 type Screen = 'setup' | 'quiz' | 'result';
 
@@ -18,9 +20,10 @@ export class QuizComponent {
   readonly topics = TOPICS;
   readonly topicLabel = topicLabel;
   readonly modes: ReadonlyArray<{ key: Mode; label: string; hint: string }> = [
-    { key: 'learn', label: 'Lernen', hint: 'Alle Fragen der Auswahl, gemischt' },
+    { key: 'smart', label: 'Heute lernen', hint: 'Fällige Wiederholungen, dann neue Fragen' },
+    { key: 'learn', label: 'Alle Fragen', hint: 'Die ganze Auswahl, gemischt' },
     { key: 'weak', label: 'Fehler wiederholen', hint: 'Nur Fragen, die zuletzt falsch waren' },
-    { key: 'exam', label: 'Probeprüfung', hint: 'Zufällige Auswahl, am Ende Auswertung' },
+    { key: 'exam', label: 'Zufallstest', hint: 'Zufällige Fragen, selbst bewertet – keine echte Prüfungssimulation' },
   ];
 
   // --- data ---
@@ -29,11 +32,11 @@ export class QuizComponent {
   readonly error = signal(false);
 
   // --- setup form ---
-  readonly mode = signal<Mode>('learn');
+  readonly mode = signal<Mode>('smart');
   readonly selectedTopics = signal<Topic[]>(TOPICS.map((t) => t.key));
   readonly from = signal<number | null>(null);
   readonly to = signal<number | null>(null);
-  readonly examSize = signal(20);
+  readonly size = signal(20);
 
   // --- session ---
   readonly screen = signal<Screen>('setup');
@@ -43,6 +46,15 @@ export class QuizComponent {
   readonly verdicts = signal<Record<number, Verdict>>({});
 
   readonly progress = this.progressService.progress;
+  readonly typing = this.progressService.typing;
+
+  // --- typed answer ---
+  readonly typed = signal('');
+  readonly typedEl = viewChild<ElementRef<HTMLInputElement>>('typedEl');
+  readonly match = computed(() => {
+    const q = this.current();
+    return this.revealed() && q && this.typed().trim() ? matchAnswer(q.answer, this.typed()) : null;
+  });
 
   readonly current = computed(() => this.deck()[this.index()] ?? null);
   readonly correctCount = computed(() => Object.values(this.verdicts()).filter((v) => v === 'c').length);
@@ -53,9 +65,23 @@ export class QuizComponent {
   readonly poolSize = computed(() => {
     const pool = filterPool(this.all(), { topics: this.selectedTopics(), from: this.from(), to: this.to() });
     const p = this.progress();
-    if (this.mode() === 'weak') return pool.filter((q) => p[q.id]?.last === 'w').length;
-    if (this.mode() === 'exam') return Math.min(pool.length, this.examSize());
-    return pool.length;
+    switch (this.mode()) {
+      case 'smart':
+        return Math.min(this.size(), smartCandidates(pool, p, Date.now()).length);
+      case 'weak':
+        return pool.filter((q) => p[q.id]?.last === 'w').length;
+      case 'exam':
+        return Math.min(pool.length, this.size());
+      default:
+        return pool.length;
+    }
+  });
+
+  /** Reviews that are due right now (across all topics). */
+  readonly dueCount = computed(() => {
+    const p = this.progress();
+    const now = Date.now();
+    return this.all().filter((q) => isDue(p[q.id], now)).length;
   });
 
   /** Mastery per topic, based on the last answer given to each question. */
@@ -64,13 +90,16 @@ export class QuizComponent {
     return TOPICS.map((t) => {
       const qs = this.all().filter((q) => q.topic === t.key);
       const seen = qs.filter((q) => p[q.id]).length;
-      const known = qs.filter((q) => p[q.id]?.last === 'c').length;
+      const known = qs.filter((q) => (p[q.id]?.box ?? 0) >= MASTERED_BOX).length;
       return { ...t, total: qs.length, seen, known, pct: percent(known, qs.length) };
     });
   });
   readonly totalKnown = computed(() => this.topicStats().reduce((s, t) => s + t.known, 0));
 
   constructor() {
+    // focus the answer field whenever it appears (new question, typing mode on)
+    effect(() => this.typedEl()?.nativeElement.focus());
+
     this.questionService
       .getQuestions()
       .pipe(takeUntilDestroyed())
@@ -96,9 +125,13 @@ export class QuizComponent {
     (which === 'from' ? this.from : this.to).set(n !== null && Number.isFinite(n) ? n : null);
   }
 
-  setExamSize(raw: string): void {
+  setSize(raw: string): void {
     const n = Math.floor(Number(raw));
-    this.examSize.set(Number.isFinite(n) && n > 0 ? n : 20);
+    this.size.set(Number.isFinite(n) && n > 0 ? n : 20);
+  }
+
+  setTyping(on: boolean): void {
+    this.progressService.setTyping(on);
   }
 
   start(): void {
@@ -109,7 +142,7 @@ export class QuizComponent {
         topics: this.selectedTopics(),
         from: this.from(),
         to: this.to(),
-        examSize: this.examSize(),
+        size: this.size(),
       },
       this.progress(),
     );
@@ -136,6 +169,7 @@ export class QuizComponent {
   answer(verdict: Verdict): void {
     const q = this.current();
     if (!q || !this.revealed()) return;
+    this.typed.set('');
     this.verdicts.update((v) => ({ ...v, [q.id]: verdict }));
     this.progressService.record(q.id, verdict);
     if (this.index() + 1 >= this.deck().length) {
@@ -170,6 +204,7 @@ export class QuizComponent {
     this.index.set(0);
     this.verdicts.set({});
     this.revealed.set(false);
+    this.typed.set('');
     this.screen.set('quiz');
   }
 }

@@ -134,3 +134,15 @@ progress::-moz-progress-bar { background: var(--good); }
   .stat { grid-template-columns: 1fr 3rem; }
   .stat progress { grid-column: 1 / -1; grid-row: 2; }
 }
+
+/* typed answer */
+.toggle { display: flex; gap: .6rem; align-items: baseline; cursor: pointer; }
+.toggle small { color: var(--muted); }
+.typed {
+  font: inherit; width: 100%; padding: .8rem 1rem; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text);
+}
+.a .hit { color: var(--good); font-weight: 700; }
+.a .miss { color: var(--bad); font-weight: 700; text-decoration: underline wavy; text-underline-offset: 3px; }
+.mine { color: var(--muted); font-size: .95rem; overflow-wrap: anywhere; }
+.mine strong { color: var(--text); }
